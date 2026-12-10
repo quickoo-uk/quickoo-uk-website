@@ -10,12 +10,12 @@ import { Navigate } from "react-router-dom";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ScrollManager } from "@/components/ScrollManager";
+import { SeoManager } from "@/components/SeoManager";
 import { BookingProvider } from "@/contexts/BookingContext";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import ServicesPlaceholder from "./pages/ServicesPlaceholder";
 import CarTypePage from "./pages/CarTypePage";
-import PricingPage from "./pages/Pricing";
 import AboutPage from "./pages/About";
 import ContactPage from "./pages/Contact";
 import BookNowPage from "./pages/BookNow";
@@ -53,6 +53,7 @@ const queryClient = new QueryClient();
 
 const Layout = ({ children, isFooter }: { children: React.ReactNode; isFooter?: boolean;}) => (
   <div className="flex flex-col min-h-screen overflow-x-hidden w-full">
+    <SeoManager />
     <Navbar />
     <main className="flex-grow pt-16 sm:pt-20 w-full overflow-x-hidden">{children}</main>
     {isFooter !== false && <Footer />}
@@ -129,14 +130,9 @@ export default function App() {
                 </Layout>
               }
             />
-            <Route
-              path="/pricing"
-              element={
-                <Layout>
-                  <PricingPage />
-                </Layout>
-              }
-            />
+            {/* /pricing held template demo content; it is unpublished and
+                redirects to /get-quotes until Quickoo supplies real pricing. */}
+            <Route path="/pricing" element={<Navigate to="/get-quotes" replace />} />
             <Route
               path="/get-quotes"
               element={

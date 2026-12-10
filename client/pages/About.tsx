@@ -4,7 +4,6 @@ import {
   TrendingUp,
   Heart,
   ShieldCheck,
-  Leaf,
   Globe,
   Sparkles,
   Star,
@@ -44,7 +43,7 @@ const features = [
     icon: Users,
     title: "Professional Chauffeur",
     description:
-      "When selecting a chauffeur, the key is finding strong drivers who act professionally and are committed to providing excellent service for our customers. Our chauffeurs are courteous, discreet, knowledgeable about the road network within the UK, and can take their clients on the most efficient routes and promise to deliver smooth journeys.",
+      "We select chauffeurs who are professional, courteous and committed to excellent service. Our chauffeurs are discreet, knowledgeable about the road network within the UK, and can take their clients on the most efficient routes and promise to deliver smooth journeys.",
   },
   {
     icon: Star,
@@ -68,7 +67,7 @@ const features = [
     icon: Zap,
     title: "Travel Across the UK",
     description:
-      "If your trip includes travelling to another location within the UK, for example, travelling within the London area, or travelling out of London, for example, by travelling to another location in either England, Scotland, Wales or Northern Ireland, Quickoo provides long-distance private chauffeur travel.",
+      "Whether you are travelling across London or to anywhere in England, Scotland, Wales or Northern Ireland, Quickoo provides long-distance private chauffeur travel.",
   },
 ];
 
@@ -76,12 +75,12 @@ const pillars = [
   {
     icon: ShieldCheck,
     title: "Safety First",
-    text: "Fleet-wide telemetry, quarterly chauffeur wellness checks, and ISO-aligned safety playbooks.",
+    text: "Licensed chauffeurs, regular vehicle checks and clear safety procedures on every journey.",
   },
   {
-    icon: Leaf,
-    title: "Sustainable Luxury",
-    text: "Hybrid and electric flagships, carbon-offset journeys, and regenerative partnerships.",
+    icon: Lock,
+    title: "Discretion",
+    text: "Confidential, unobtrusive travel for executives, VIPs and private clients.",
   },
   {
     icon: Globe,
@@ -91,34 +90,7 @@ const pillars = [
   {
     icon: Sparkles,
     title: "Experience Design",
-    text: "Signature welcome rituals, personalized playlists, and amenities inspired by boutique hotels.",
-  },
-];
-
-const milestones = [
-  {
-    year: "2015",
-    title: "A Vision Takes Flight",
-    description:
-      "Quickoo launches in London with ten impeccably maintained Mercedes sedans and a promise—luxury that never sleeps.",
-  },
-  {
-    year: "2019",
-    title: "National Expansion",
-    description:
-      "Operations scale to Manchester, Birmingham, and Edinburgh with fleet telematics and live concierge routing.",
-  },
-  {
-    year: "2023",
-    title: "Sustainability Mandate",
-    description:
-      "Hybrid and electric vehicles account for 60% of all journeys, supported by intelligent charge scheduling.",
-  },
-  {
-    year: "2025",
-    title: "Luxury Reimagined",
-    description:
-      "New bespoke experiences: runway-to-resort transfers, corporate mobility suites, and tailored city immersions.",
+    text: "Signature welcome rituals, personalised playlists, and amenities inspired by boutique hotels.",
   },
 ];
 
@@ -128,7 +100,7 @@ const difference = [
     title: "Signature Services",
     points: [
       "Professionally trained chauffeurs with service playbooks for VIP, executive, and family travel.",
-      "Personalized onboard touches: fragrance, ambient lighting, custom playlists, refreshments.",
+      "Personalised onboard touches: fragrance, ambient lighting, custom playlists, refreshments.",
     ],
   },
   {
@@ -169,8 +141,8 @@ const programs = [
 
 const contactHighlights = [
   {
-    label: "Flagship Lounge",
-    value: "450 Bath Road, Longford, London Heathrow, UB7 0EB",
+    label: "Our office",
+    value: "450 Bath Road, Longford, Heathrow, UB7 0EB",
   },
   { label: "Concierge", value: "020 3576 1617" },
   { label: "Availability", value: "24/7 seamless support" },
@@ -180,8 +152,8 @@ export default function AboutPage() {
   return (
     <div className="bg-gradient-to-b from-white via-[#fafbff] to-white text-slate-900 overflow-hidden">
       <Helmet>
-        <title>About Quickoo | Luxury Chauffeur Service in the UK</title>
-        <meta name="description" content="Learn about Quickoo, a trusted luxury chauffeur service in the UK, offering executive travel, airport transfers, corporate transport, and premium private journeys." />
+        <title>About Quickoo | Luxury Chauffeur Service London</title>
+        <meta name="description" content="Meet Quickoo, the Heathrow-based chauffeur company behind professional airport transfers, corporate travel and private journeys across London and the UK." />
       </Helmet>
       <motion.section
         className="relative overflow-hidden min-h-[70vh] flex items-center bg-gradient-to-br from-white via-[#f1f5ff] to-[#fdf2e9]"
@@ -222,7 +194,7 @@ export default function AboutPage() {
                   <Link to="/#home-booking" className="luxury-button-gold px-7 py-3 text-base rounded-full inline-block">
                     Book Now
                   </Link>
-                  <Link to="/fleet/business-class" className="rounded-full border border-slate-300 px-7 py-3 text-base font-semibold text-slate-900 hover:bg-white transition inline-block">
+                  <Link to="/why-choose/luxury-fleet" className="rounded-full border border-slate-300 px-7 py-3 text-base font-semibold text-slate-900 hover:bg-white transition inline-block">
                     View Fleet
                   </Link>
                 </div>
@@ -277,7 +249,7 @@ export default function AboutPage() {
                     <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" />
                   </div>
                   <div className="flex items-center justify-between text-xs text-slate-500 uppercase tracking-[0.4em]">
-                    <span>Hybrid ready</span>
+                    <span>Chauffeur driven</span>
                     <span>WiFi onboard</span>
                     <span>Ambient suite</span>
                   </div>
@@ -425,10 +397,10 @@ export default function AboutPage() {
                     Quickoo's vision when it started was very clear: to reinvent the way people travel privately on the ground by pairing luxury vehicles and superior customer support. We saw that customers needed more than just a basic taxi/ride-share for transportation; they want a quality chauffeur experience to reflect the value of their trip.
                   </p>
                   <p>
-                    As we have grown from our original London location to multiple locations around the UK, we have continued to offer a personal touch to our service, which has helped us create great relationships with our customers. Whether it’s an individual airport transfer for someone, a corporate travel plan with several legs or a VIP event, we have built strong relationships with customers who appreciate reliability, professionalism and exceptional service levels.
+                    Since we started, we have continued to offer a personal touch to our service, which has helped us create great relationships with our customers. Whether it’s an individual airport transfer for someone, a corporate travel plan with several legs or a VIP event, we have built strong relationships with customers who appreciate reliability, professionalism and exceptional service levels.
                   </p>
                   <p>
-                    Quickoo provides transportation to domestic and international customers today, focusing on creating custom transportation solutions for all of your needs. Quickoo has a dedicated team with experience who ensures that every aspect of a journey is well planned to ensure that the journey is smooth, reliable and stress-free. You may require airport transfer or corporate transport, perhaps event transport, or even a fit for you during the day; you can rest assured that your every journey through Quickoo will be nothing but exceptional!
+                    Quickoo provides transportation to domestic and international customers today, focusing on creating custom transportation solutions for all of your needs. Quickoo has a dedicated team with experience who ensures that every aspect of a journey is well planned to ensure that the journey is smooth, reliable and stress-free. You may require an airport transfer or corporate transport, event transport, or a chauffeur for the whole day; you can rest assured that your every journey through Quickoo will be nothing but exceptional!
                   </p>
                 </div>
 
@@ -484,7 +456,7 @@ export default function AboutPage() {
               What Makes Quickoo Different?
             </h2>
             <p className="text-base sm:text-lg text-slate-600 font-inter">
-              You should not have to worry about your travel in Luxury; that is why we design everything (our service) with three pillars: convenience, professionalism, and comfort.
+              Luxury travel should be effortless. That is why our service is built on three pillars: convenience, professionalism and comfort.
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -534,7 +506,7 @@ export default function AboutPage() {
 
               <div className="lg:col-span-7 space-y-8">
                 <p className="text-base sm:text-lg text-slate-800 font-inter leading-relaxed font-medium">
-                  Every client has individual requirements. We provide affordable chauffeur services to suit your schedule. Every client has different travel requirements, which is why we offer flexible chauffeur solutions that adapt to your schedule. Whether you are travelling for business, attending a wedding, hosting international guests, or planning a sightseeing tour, we work to provide a service that reflects your individual needs.
+                  Every client has different travel requirements, which is why we offer flexible chauffeur solutions that adapt to your schedule. Whether you are travelling for business, attending a wedding, hosting international guests, or planning a sightseeing tour, we work to provide a service that reflects your individual needs.
                 </p>
                 <div className="rounded-3xl bg-[#487307]/5 border border-[#487307]/15 p-6 sm:p-8">
                   <p className="text-lg sm:text-xl font-semibold text-[#2a4204] italic leading-relaxed">
@@ -704,10 +676,7 @@ export default function AboutPage() {
               </h2>
               <div className="space-y-4 text-slate-600 font-inter leading-relaxed">
                 <p>
-                  Clients select Quickoo as a remote service because they appreciate the professional approach we take to every customer we work with. The quality of service we offer is paramount to our continued success. If you want to feel secure, confidential and satisfy your client's needs, we take the utmost care and attention to detail in everything we do to ensure that every trip is well taken care of.
-                </p>
-                <p>
-                  Our commitment to exceeding expectations has enabled us to maintain ongoing partnerships with local companies and government agencies, including, but not limited to, airlines, universities, hotels, utility companies and international private travel agencies in the United Kingdom.
+                  Clients choose Quickoo because they appreciate the professional approach we take to every customer we work with. The quality of service we offer is paramount to our continued success. Whether you are travelling yourself or booking for a client, we take the utmost care and attention to detail in everything we do to ensure that every trip is well taken care of.
                 </p>
               </div>
             </motion.div>
@@ -742,44 +711,6 @@ export default function AboutPage() {
       </motion.section>
 
       <motion.section
-        className="section-spacing bg-white text-dark"
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, amount: 0.2 }}
-        variants={stagger}
-      >
-        <div className="section-container space-y-10">
-          <div className="text-center space-y-3">
-            <p className="uppercase tracking-[0.4em] text-sm text-gold">Journey</p>
-            <h2 className="text-3xl sm:text-4xl font-montserrat font-bold">
-              Milestones that define us
-            </h2>
-          </div>
-          <div className="relative">
-            <div className="absolute left-4 sm:left-1/2 h-full w-[2px] bg-gradient-to-b from-gold to-transparent" />
-            <div className="space-y-12">
-              {milestones.map((milestone, index) => (
-                <motion.div
-                  key={milestone.title}
-                  className={`relative sm:w-[48%] ${index % 2 === 0 ? "sm:ml-auto" : "sm:mr-auto"
-                    }`}
-                  variants={fadeInUp}
-                >
-                  <div className="rounded-3xl bg-muted p-6 shadow-lg">
-
-                    <h3 className="text-xl font-montserrat font-semibold text-dark mt-2">
-                      {milestone.title}
-                    </h3>
-                    <p className="text-gray-600 font-inter mt-2">{milestone.description}</p>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </motion.section>
-
-      <motion.section
         className="section-spacing bg-gradient-to-b from-white via-[#f8f9fb] to-white"
         initial="hidden"
         whileInView="visible"
@@ -790,7 +721,7 @@ export default function AboutPage() {
           <div className="text-center space-y-3">
             <p className="uppercase tracking-[0.4em] text-md text-slate-500">The Quickoo difference</p>
             <h2 className="text-3xl sm:text-4xl font-montserrat font-semibold text-slate-900">
-              Designed for discerning travelers
+              Designed for discerning travellers
             </h2>
           </div>
           <div className="grid lg:grid-cols-3 gap-6">
@@ -845,7 +776,7 @@ export default function AboutPage() {
               </div>
             </div>
             <div className="grid sm:grid-cols-3 gap-4">
-              {["Eco-Friendly", "Premium Comfort", "Latest Models"].map((feature) => (
+              {["Professional Chauffeurs", "Premium Comfort", "Latest Models"].map((feature) => (
                 <div key={feature} className="rounded-2xl bg-muted p-4 text-center font-semibold">
                   {feature}
                 </div>
@@ -879,7 +810,7 @@ export default function AboutPage() {
               Let’s craft your next journey
             </h2>
             <p className="text-gray-700 font-inter">
-              Speak with our 24/7 concierge to customize itineraries, corporate travel programs,
+              Speak with our 24/7 concierge to customise itineraries, corporate travel programmes,
               or event mobility suites. We orchestrate everything—from airport fast-track to last-mile
               experiences across the UK and beyond.
             </p>
@@ -900,25 +831,12 @@ export default function AboutPage() {
           </div>
           <div className="rounded-[32px] border border-dark/5 bg-white/60 p-8 shadow-2xl space-y-6">
             <h3 className="text-2xl font-montserrat font-semibold text-dark">
-              Excellence, verified.
+              Excellence on every journey.
             </h3>
             <p className="text-gray-600 font-inter">
-              Independent audits for safety, sustainability, and service keep us accountable to the
-              standards we set. We continue to pioneer eco-luxury transportation, expanding to every
-              major UK city with uncompromised hospitality.
+              We hold ourselves to the standards we set: licensed chauffeurs, well-maintained vehicles
+              and attentive, discreet service from booking to arrival.
             </p>
-            <div className="flex gap-4 flex-wrap">
-              {["Luxury Transport Guild", "Five-Star Chauffeur Collective"].map(
-                (badge) => (
-                  <span
-                    key={badge}
-                    className="rounded-full border border-dark/15 bg-dark/5 px-4 py-2 text-sm font-semibold text-dark"
-                  >
-                    {badge}
-                  </span>
-                )
-              )}
-            </div>
           </div>
         </div>
       </motion.section>

@@ -51,6 +51,15 @@ const CONCIERGE_CAR_NAMES: Record<string, string> = {
 };
 
 
+const SERVICE_LABELS: Record<string, { name: string; title: string; phrase: string }> = {
+  "airport-transfers": { name: "Airport Transfers", title: "Airport Transfer", phrase: "airport transfer" },
+  "corporate-travel": { name: "Corporate Travel", title: "Corporate Travel", phrase: "corporate travel" },
+  "special-events": { name: "Special Events", title: "Event Chauffeur", phrase: "event chauffeur" },
+  "city-tours": { name: "City Tours", title: "City Tour", phrase: "city tour" },
+  "private-jet-chauffeur": { name: "Private Jet Chauffeur", title: "Private Jet Chauffeur", phrase: "private jet chauffeur" },
+  "london-cruise-transfer": { name: "London Cruise Transfers", title: "London Cruise Transfer", phrase: "London cruise transfer" },
+};
+
 const SERVICE_TAGLINES: Record<string, { title: string; highlight: string }> = {
   "airport-transfers": {
     title: "Seamless airport transfers,",
@@ -109,7 +118,7 @@ const coreHighlights = [
   {
     title: "Signature hospitality",
     description:
-      "Chauffeurs trained in luxury etiquette, bilingual support, and personalized onboard touches.",
+      "Chauffeurs trained in luxury etiquette, bilingual support, and personalised onboard touches.",
   },
   {
     title: "Transparent pricing",
@@ -128,7 +137,7 @@ const getServicePillars = (serviceId?: string) => {
     {
       icon: ShieldCheck,
       title: "Trusted Professionals",
-      copy: "DBS verified, elevated etiquette standards, and regular safety check.",
+      copy: "DBS-checked chauffeurs, high service standards and regular safety checks.",
     },
     {
       icon: Star,
@@ -176,12 +185,12 @@ const getJourneySteps = (serviceId?: string) => [
   {
     title: isAirportTransfer(serviceId) ? "Chauffeur Briefing" : "Concierge Briefing",
     detail:
-      "Share traveler preferences, luggage details, and timing. Receive an annotated itinerary within 15 minutes.",
+      "Share traveller preferences, luggage details, and timing. Receive an annotated itinerary within 15 minutes.",
   },
   {
     title: "Live Journey Tracking",
     detail:
-      "Personalized link with chauffeur profile, vehicle telemetry, and real-time ETA adjustments.",
+      "Personalised link with chauffeur profile, vehicle telemetry, and real-time ETA adjustments.",
   },
   {
     title: "Arrival Rituals",
@@ -192,7 +201,7 @@ const getJourneySteps = (serviceId?: string) => [
 ];
 
 const premiumAddOns = [
-  { label: "Event command center", note: "On-demand event coordination and live comms." },
+  { label: "Event command centre", note: "On-demand event coordination and live comms." },
   { label: "Security liaison", note: "Professional security and close-protection coordination." },
   { label: "Private route curator", note: "Custom route planning for multi-city and VIP transfers." },
   { label: "Brand integrations", note: "Branding, vehicle wraps and guest experience integrations." },
@@ -201,7 +210,13 @@ const premiumAddOns = [
 
 
 
-const PRIVATE_JET_AIRPORTS = [
+const PRIVATE_JET_AIRPORTS: Array<{
+  name: string;
+  description: string;
+  icon: typeof Sparkles;
+  /** Card footer label; defaults to "24/7 FBO". */
+  availability?: string;
+}> = [
   {
     name: "Farnborough Airport",
     description: "The most popular private-jet airport in the UK, dedicated exclusively to business aviation, offering fast handling and premium executive services.",
@@ -209,7 +224,7 @@ const PRIVATE_JET_AIRPORTS = [
   },
   {
     name: "London Biggin Hill Airport",
-    description: "Located close to central London, this airport specializes in VIP and private jet services with a strong focus on discretion and luxury.",
+    description: "Located close to central London, this airport specialises in VIP and private jet services with a strong focus on discretion and luxury.",
     icon: ShieldCheck,
   },
   {
@@ -219,13 +234,14 @@ const PRIVATE_JET_AIRPORTS = [
   },
   {
     name: "Harrods Aviation",
-    description: "Offers robust private aviation facilities alongside commercial operations, making it a versatile option for business jet travelers.",
+    description: "Offers robust private aviation facilities alongside commercial operations, making it a versatile option for business jet travellers.",
     icon: MapPin,
   },
   {
     name: "RAF Northolt",
     description: "A military airbase that permits limited private and VIP flights, subject to prior clearance and strict operational approval.",
     icon: Star,
+    availability: "By prior arrangement",
   },
   {
     name: "London City Airport",
@@ -234,7 +250,7 @@ const PRIVATE_JET_AIRPORTS = [
   },
   {
     name: "The Windsor by Heathrow",
-    description: "The most exclusive and private terminal at Heathrow, offering ultimate discretion and luxury for VIP travelers, with personal suite access and direct tarmac-side transfers.",
+    description: "The most exclusive and private terminal at Heathrow, offering ultimate discretion and luxury for VIP travellers, with personal suite access and direct tarmac-side transfers.",
     icon: Sparkles,
   },
 ];
@@ -285,12 +301,18 @@ export default function ServicesPlaceholder() {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
 
-  const serviceName = id
+  const fallbackServiceName = id
     ? id
       .split("-")
       .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
       .join(" ")
     : "Service";
+  const serviceLabel = SERVICE_LABELS[id ?? ""];
+  // Display name (chip, alt text), singular title (button) and the in-sentence
+  // phrase, so templates read "airport transfer experience", "London cruise transfer" etc.
+  const serviceName = serviceLabel?.name ?? fallbackServiceName;
+  const serviceTitle = serviceLabel?.title ?? fallbackServiceName;
+  const servicePhrase = serviceLabel?.phrase ?? fallbackServiceName.toLowerCase();
 
   const serviceImage = SERVICE_IMAGES[id ?? ""] ?? SERVICE_IMAGES["business"];
   const voice = getServiceVoice(id);
@@ -333,7 +355,7 @@ export default function ServicesPlaceholder() {
                   </>
                 ) : (
                   <>
-                    Bespoke {serviceName.toLowerCase()}{" "}
+                    Bespoke {servicePhrase}{" "}
                     <span className="bg-gradient-to-r from-[#0f1801] via-[#2a4204] to-[#487307] bg-clip-text text-transparent">
                       without compromise.
                     </span>
@@ -342,7 +364,7 @@ export default function ServicesPlaceholder() {
               </h1>
               <p className="text-lg text-slate-600 font-inter max-w-2xl">
                 {voice.heroLead}, telemetry-enabled precision, and sensorial hospitality
-                converge to deliver the UK’s most trusted {serviceName.toLowerCase()} experience.
+                converge to deliver the UK’s most trusted {servicePhrase} experience.
               </p>
             </div>
             <div className="flex flex-wrap gap-4">
@@ -350,7 +372,7 @@ export default function ServicesPlaceholder() {
                 onClick={() => navigate('/#home-booking')}
                 className="rounded-full luxury-button-gold px-8 py-3 text-base font-semibold text-white shadow-lg shadow-[#0a1a02]/35 transition hover:scale-[1.02]"
               >
-                Book {serviceName}
+                Book {serviceTitle}
               </button>
 
             </div>
@@ -646,7 +668,7 @@ export default function ServicesPlaceholder() {
                             >
                               Book Primary Terminal <ArrowRight className="w-5 h-5 group-hover/btn:translate-x-2 transition-transform" />
                             </button>
-                            <span className="text-xs text-slate-400 font-medium">Global Dispatch Center</span>
+                            <span className="text-xs text-slate-400 font-medium">Dispatch Centre</span>
                           </div>
                         </div>
                       </div>
@@ -686,7 +708,7 @@ export default function ServicesPlaceholder() {
                         >
                           Book Terminal <ArrowRight className="w-4 h-4" />
                         </button>
-                        <div className="text-[10px] text-slate-400 uppercase tracking-widest font-bold">24/7 FBO</div>
+                        <div className="text-[10px] text-slate-400 uppercase tracking-widest font-bold">{airport.availability ?? "24/7 FBO"}</div>
                       </div>
                     </motion.div>
                   ))}
@@ -707,8 +729,8 @@ export default function ServicesPlaceholder() {
               Everything you need before wheels roll
             </h2>
             <p className="max-w-2xl mx-auto text-slate-600 font-inter">
-              Inspired by our About experience, this page adapts dynamically to the service selected while
-              keeping the design language cohesive across Quickoo.
+              Every booking is planned around your schedule, with a professional chauffeur, a spotless vehicle
+              and support from our team before and during your journey.
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-3">
@@ -731,11 +753,11 @@ export default function ServicesPlaceholder() {
           <div className="space-y-8">
             <p className="uppercase tracking-[0.4em] text-xl text-slate-500">Experience design</p>
             <h2 className="text-3xl sm:text-4xl font-montserrat font-bold text-dark">
-              Tailored {serviceName.toLowerCase()} journeys
+              Tailored {servicePhrase} journeys
             </h2>
             <p className="text-slate-600 font-inter">
-              We obsess over sensory details, technology, and human touchpoints. Your service page mirrors
-              the About aesthetic so guests feel continuity from storytelling to booking.
+              From the first enquiry to arrival, we take care of the details – timing, luggage, flight
+              changes and any special requests – so you can simply relax.
             </p>
             <div className="space-y-4">
               {getServicePillars(id).map(({ icon: Icon, title, copy }) => (
@@ -768,7 +790,7 @@ export default function ServicesPlaceholder() {
             <div className="mt-8 rounded-2xl border border-gold/30 bg-[#fff6e8] p-6 text-sm text-slate-600 font-inter">
               <p className="uppercase tracking-[0.4em] text-xs text-gold mb-2">Quickoo radius</p>
               <p>
-                Available across all London airports, major cities, and partner cities, with global dispatch via Quickoo Collective.
+                Available at all London airports and across the UK.
               </p>
             </div>
           </div>
@@ -801,7 +823,7 @@ export default function ServicesPlaceholder() {
                 </h2>
                 <div className="space-y-6">
                   <p className="text-lg sm:text-xl text-gray-600 font-inter leading-relaxed">
-                    Your journey is more than a destination. It's a calculated orchestration of comfort, timing, and personal preference, managed in real-time by London's most discrete logistics experts.
+                    Your journey is more than a destination. It's a calculated orchestration of comfort, timing, and personal preference, managed in real-time by London's most discreet travel specialists.
                   </p>
                   <p className="text-base text-gray-500 font-inter leading-relaxed max-w-lg">
                     We transcend the standard chauffeur model by providing a dedicated experience desk that monitors every mile, ensuring your transition is as seamless as it is silent.
@@ -870,7 +892,7 @@ export default function ServicesPlaceholder() {
           <div className="space-y-6">
             <p className="uppercase tracking-[0.4em] text-sm text-dark/70">Ready to begin?</p>
             <h2 className="text-3xl sm:text-4xl font-montserrat font-bold text-dark">
-              Let’s plan your next {serviceName.toLowerCase()} journey
+              Let’s plan your next {servicePhrase} journey
             </h2>
             <p className="text-gray-700 font-inter">
               {voice.replyCopy}
@@ -922,7 +944,7 @@ export default function ServicesPlaceholder() {
             <div className="space-y-3">
               <p className="text-xl font-semibold flex items-start gap-2">
                 <MapPin className="text-gold" />
-                450 Bath Road, Longford, London Heathrow, UB70EB
+                450 Bath Road, Longford, Heathrow, UB7 0EB
               </p>
               <p className="text-lg font-montserrat">020 3576 1617</p>
               <p className="text-slate-600 font-inter">{voice.deskCopy}</p>

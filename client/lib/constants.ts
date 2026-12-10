@@ -3,7 +3,7 @@ export const CITY_ATTRACTIONS = [
         id: "london-eye",
         name: "London Eye",
         description: "The London Eye is a giant observation wheel offering breathtaking 360° views of London’s skyline.",
-        longDescription: "The London Eye, located on the south bank of the River Thames, is one of the most iconic landmarks in the city. Opened in 2000, it stands at 135 meters tall and has become a symbol of modern London.\n\nEach glass capsule provides stunning panoramic views of famous attractions such as Big Ben, Buckingham Palace, and St. Paul’s Cathedral. It is a must-visit attraction for families, couples, and photography lovers, especially during sunset and nighttime.",
+        longDescription: "The London Eye, located on the south bank of the River Thames, is one of the most iconic landmarks in the city. Opened in 2000, it stands at 135 metres tall and has become a symbol of modern London.\n\nEach glass capsule provides stunning panoramic views of famous attractions such as Big Ben, Buckingham Palace, and St Paul’s Cathedral. It is a must-visit attraction for families, couples, and photography lovers, especially during sunset and nighttime.",
         image: "/services/city-tours/londonEye.jpg",
         mapUrl: "https://www.google.com/maps/search/?api=1&query=London+Eye",
         features: ["Panoramic views", "VIP cabins available", "Fast-track entry support"]
@@ -30,7 +30,7 @@ export const CITY_ATTRACTIONS = [
         id: "big-ben",
         name: "Big Ben & Houses of Parliament",
         description: "Big Ben and the Houses of Parliament represent the heart of British government and history.",
-        longDescription: "Big Ben is the nickname for the Great Bell inside the Elizabeth Tower, located at the Palace of Westminster. Completed in 1859, it is one of the most recognizable clock towers in the world.\n\nThe adjoining Houses of Parliament are where the UK government meets and passes laws. This historic site reflects Britain’s democratic tradition and offers stunning views along the River Thames.",
+        longDescription: "Big Ben is the nickname for the Great Bell inside the Elizabeth Tower, located at the Palace of Westminster. Completed in 1859, it is one of the most recognisable clock towers in the world.\n\nThe adjoining Houses of Parliament are where the UK government meets and passes laws. This historic site reflects Britain’s democratic tradition and offers stunning views along the River Thames.",
         image: "/services/city-tours/Big Ben & Houses of Parliament.jpg",
         mapUrl: "https://www.google.com/maps/search/?api=1&query=Big+Ben",
         features: ["Elizabeth Tower", "Westminster Hall", "Political history"]
@@ -39,7 +39,7 @@ export const CITY_ATTRACTIONS = [
         id: "british-museum",
         name: "British Museum",
         description: "The British Museum is one of the world’s largest museums, showcasing global history and culture.",
-        longDescription: "Established in 1753, the British Museum houses a vast collection of artifacts from across the world, spanning thousands of years of human history.\n\nHighlights include the Rosetta Stone, Egyptian mummies, and ancient Greek sculptures. Entry is free, making it one of the most popular tourist attractions in London for history and culture enthusiasts.",
+        longDescription: "Established in 1753, the British Museum houses a vast collection of artefacts from across the world, spanning thousands of years of human history.\n\nHighlights include the Rosetta Stone, Egyptian mummies, and ancient Greek sculptures. Entry is free, making it one of the most popular tourist attractions in London for history and culture enthusiasts.",
         image: "/services/city-tours/British Museum.png",
         mapUrl: "https://www.google.com/maps/search/?api=1&query=British+Museum",
         features: ["Rosetta Stone", "Egyptian Mummies", "Great Court"]
@@ -48,7 +48,7 @@ export const CITY_ATTRACTIONS = [
         id: "tower-bridge",
         name: "Tower Bridge",
         description: "Tower Bridge is a historic and iconic bascule bridge crossing the River Thames.",
-        longDescription: "Completed in 1894, Tower Bridge is one of London’s most photographed landmarks. Its distinctive Victorian Gothic design makes it instantly recognizable.\n\nVisitors can explore the glass walkway for panoramic river views and learn about the bridge’s engineering history inside the Tower Bridge Exhibition.",
+        longDescription: "Completed in 1894, Tower Bridge is one of London’s most photographed landmarks. Its distinctive Victorian Gothic design makes it instantly recognisable.\n\nVisitors can explore the glass walkway for panoramic river views and learn about the bridge’s engineering history inside the Tower Bridge Exhibition.",
         image: "/services/city-tours/Tower Bridge.jpg",
         mapUrl: "https://www.google.com/maps/search/?api=1&query=Tower+Bridge",
         features: ["Glass Walkways", "Engine Rooms", "Panoramic views"]
@@ -75,7 +75,7 @@ export const CITY_ATTRACTIONS = [
         id: "trafalgar-square",
         name: "Trafalgar Square",
         description: "Trafalgar Square is a lively public square celebrating British history and culture.",
-        longDescription: "Trafalgar Square was built in the 19th century to commemorate the Battle of Trafalgar. At its center stands Nelson’s Column, honoring Admiral Horatio Nelson.\n\nThe square is a popular meeting place for tourists and locals and often hosts public events, celebrations, and cultural performances. It is surrounded by important landmarks and museums.",
+        longDescription: "Trafalgar Square was built in the 19th century to commemorate the Battle of Trafalgar. At its centre stands Nelson’s Column, honouring Admiral Horatio Nelson.\n\nThe square is a popular meeting place for tourists and locals and often hosts public events, celebrations, and cultural performances. It is surrounded by important landmarks and museums.",
         image: "/services/city-tours/Trafalgar Square.jpg",
         mapUrl: "https://www.google.com/maps/search/?api=1&query=Trafalgar+Square",
         features: ["Nelson's Column", "National Gallery", "Fourth Plinth"]

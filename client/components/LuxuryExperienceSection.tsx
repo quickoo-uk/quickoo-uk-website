@@ -68,7 +68,7 @@ export const LuxuryExperienceSection = () => {
                         </h3>
 
                         <p className="text-sm font-inter text-gray-600 leading-relaxed">
-                            The chauffeur service basically organises every part of the journey from booking to your arrival at the destination.
+                            We organise every part of the journey, from booking to your arrival at the destination.
                         </p>
 
                         <div className="absolute bottom-0 left-0 w-full h-1 bg-[#487307] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
@@ -83,11 +83,11 @@ export const LuxuryExperienceSection = () => {
                         </div>
 
                         <h3 className="text-xl font-montserrat font-bold text-dark mb-4">
-                            Moment You Can Create
+                            Thoughtful Hospitality
                         </h3>
 
                         <p className="text-sm font-inter text-gray-600 leading-relaxed">
-                            You can create an amazing moment with premium amenities because our chauffeurs provide the best hospitality service.
+                            Premium amenities and attentive chauffeurs make every journey a pleasure.
                         </p>
 
                         <div className="absolute bottom-0 left-0 w-full h-1 bg-[#487307] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />

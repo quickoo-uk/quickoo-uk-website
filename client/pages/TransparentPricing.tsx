@@ -62,12 +62,6 @@ const pricingPrinciples = [
 
 const financialCompliance = [
     {
-        title: "FCA Compliant",
-        description: "Payment processes aligned with Financial Conduct Authority guidelines.",
-        standard: "FCA Standards",
-    },
-
-    {
         title: "Consumer Rights",
         description: "Terms and conditions fully aligned with UK Consumer Rights Act 2015.",
         standard: "UK Law Compliant",
@@ -77,7 +71,7 @@ const financialCompliance = [
 const relatedFeatures = [
     {
         title: "Safety First",
-        description: "ISO certified safety protocols",
+        description: "Licensed, vetted and safety-focused",
         link: "/why-choose/safety-first",
         icon: "🛡️",
     },

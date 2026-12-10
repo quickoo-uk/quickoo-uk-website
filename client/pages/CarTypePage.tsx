@@ -1,4 +1,5 @@
 import { useParams, Link } from "react-router-dom";
+import { Helmet } from "react-helmet";
 import {
   ArrowRight,
   Users,
@@ -10,7 +11,6 @@ import {
   Clock,
   Star,
   MapPin,
-  Leaf,
   Eye,
 } from "lucide-react";
 import {
@@ -61,6 +61,10 @@ export default function CarTypePage() {
   if (!carType) {
     return (
       <div className="section-spacing bg-white">
+        <Helmet>
+          <meta name="robots" content="noindex" />
+          <title>Page not found | Quickoo</title>
+        </Helmet>
         <div className="section-container text-center">
           <h1 className="text-4xl font-montserrat font-bold text-dark mb-4">
             Car Type Not Found
@@ -173,7 +177,7 @@ export default function CarTypePage() {
     ],
     "Range Rover Autobiography / Vogue": [
       "Executive Class rear seating",
-      "Deployable center console",
+      "Deployable centre console",
       "Meridian™ Signature Sound",
       "Panoramic sliding roof",
     ],
@@ -553,10 +557,10 @@ export default function CarTypePage() {
                     "Our concierge service is available around the clock to assist with your transportation needs.",
                 },
                 {
-                  icon: Leaf,
-                  title: "Eco-Friendly Choice",
+                  icon: Eye,
+                  title: "Discreet Service",
                   description:
-                    "We are committed to sustainability, offering a range of electric and hybrid vehicles for a greener journey.",
+                    "Privacy and discretion on every journey, whether you are travelling for business or pleasure.",
                 },
                 ...(carType.id === "business-vans"
                   ? [

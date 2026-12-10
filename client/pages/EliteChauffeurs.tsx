@@ -22,13 +22,13 @@ const chauffeurQualities = [
     {
         icon: Award,
         title: "Rigorous Selection Process",
-        description: "Only 1% of applicants join our team. Each chauffeur undergoes comprehensive background checks, driving assessments, and hospitality training.",
-        highlight: "1% acceptance rate",
+        description: "Every chauffeur is carefully selected, licensed and background-checked, with driving assessments and hospitality training.",
+        highlight: "Licensed & vetted",
     },
     {
         icon: Heart,
         title: "Hospitality-First Mindset",
-        description: "Trained in five-star hospitality standards with emphasis on discretion, anticipation of needs, and personalized service.",
+        description: "Trained in five-star hospitality standards with emphasis on discretion, anticipation of needs, and personalised service.",
         highlight: "5-star service",
     },
 ];
@@ -56,16 +56,16 @@ const trainingPrograms = [
 ];
 
 const chauffeurStats = [
-    { value: "1%", label: "Acceptance Rate" },
+    { value: "100%", label: "Licensed & DBS-Checked" },
     { value: "500+", label: "Elite Chauffeurs" },
-    { value: "15+", label: "Languages" },
+    { value: "24/7", label: "Availability" },
     { value: "4.9/5", label: "Average Rating" },
 ];
 
 const ukRequirements = [
     {
-        title: "Private Hire Chauffeur License",
-        description: "All chauffeurs hold valid PHV chauffeur licenses issued by local licensing authorities, meeting UK legal requirements.",
+        title: "Private Hire Chauffeur Licence",
+        description: "All chauffeurs hold valid PHV chauffeur licences issued by local licensing authorities, meeting UK legal requirements.",
         standard: "PHV Licensed",
     },
     {
@@ -107,7 +107,7 @@ const serviceStandards = [
 const relatedFeatures = [
     {
         title: "Safety First",
-        description: "ISO certified safety protocols",
+        description: "Licensed, vetted and safety-focused",
         link: "/why-choose/safety-first",
         icon: "🛡️",
     },
@@ -153,7 +153,7 @@ export default function EliteChauffeurs() {
                                     </span>
                                 </h1>
                                 <p className="text-lg text-slate-600 font-inter">
-                                    Only 1% of applicants join our elite team. Multilingual professionals trained in five-star hospitality and VIP protocol, delivering exceptional executive service on every journey.
+                                    Every chauffeur is carefully selected, licensed and background-checked. Professionals trained in five-star hospitality and VIP protocol, delivering exceptional executive service on every journey.
                                 </p>
 
                                 <div className="flex flex-wrap gap-4">
@@ -420,7 +420,7 @@ export default function EliteChauffeurs() {
                         Experience the difference elite chauffeurs make
                     </h2>
                     <p className="text-lg text-white/90 max-w-2xl mx-auto">
-                        Book your journey with our VIP-trained, multilingual chauffeurs who deliver five-star hospitality on every trip.
+                        Book your journey with our VIP-trained chauffeurs who deliver five-star hospitality on every trip.
                     </p>
                     <div className="flex flex-wrap gap-4 justify-center">
                         <Link to="/#home-booking">

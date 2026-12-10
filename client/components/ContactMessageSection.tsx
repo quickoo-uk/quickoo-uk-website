@@ -413,7 +413,7 @@ export const ContactMessageSection = () => {
               Message Received
             </DialogTitle>
             <DialogDescription className="font-inter text-white/80">
-              Your inquiry has been sent to our flagship concierge desk.
+              Your enquiry has been sent to our concierge team.
             </DialogDescription>
           </div>
           <div className="space-y-6 p-8">

@@ -11,10 +11,10 @@ const policySections = [
   {
     title: "1. Introduction & Data Controller Information",
     content: [
-      "Quickoo PVT LTD (\"we,\" \"our,\" \"us,\" or \"the Company\") is committed to protecting and respecting your privacy. This Privacy Policy explains how we collect, use, process, disclose, and safeguard your personal information when you use our premium chauffeur and car hire services operating throughout the United Kingdom.",
+      "Quickoo Private Limited (\"we,\" \"our,\" \"us,\" or \"the Company\") is committed to protecting and respecting your privacy. This Privacy Policy explains how we collect, use, process, disclose, and safeguard your personal information when you use our premium chauffeur and car hire services operating throughout the United Kingdom.",
       "We comply with the UK General Data Protection Regulation (UK GDPR), the Data Protection Act 2018, and all applicable UK data protection laws. This policy should be read alongside our Terms and Conditions.",
-      "Data Controller: Quickoo PVT LTD",
-      "Registered Office: 450 bath road, Longford, London,Heathrow, UB70EB",
+      "Data Controller: Quickoo Private Limited (Company No. 16397074)",
+      "Registered Office: 450 Bath Road, Longford, Heathrow, UB7 0EB",
       "Data Protection Officer: privacy@quickoo.co.uk",
       "Phone: 020 3576 1617"
     ]
@@ -57,7 +57,7 @@ const policySections = [
       "• Processing and managing your bookings and reservations",
       "• Coordinating chauffeur dispatch and journey logistics",
       "• Processing payments and managing billing",
-      "• Providing customer support and handling inquiries",
+      "• Providing customer support and handling enquiries",
       "• Monitoring service quality and chauffeur performance",
       "",
       "3.2 Business Operations (Legitimate Interests)",
@@ -70,9 +70,9 @@ const policySections = [
       "",
       "3.3 Marketing Communications (Consent)",
       "• Sending promotional offers and service updates (with your consent)",
-      "• Personalizing marketing content based on your preferences",
+      "• Personalising marketing content based on your preferences",
       "• Conducting customer retention activities",
-      "• Inviting participation in loyalty programs",
+      "• Inviting participation in loyalty programmes",
       "",
       "3.4 Legal Compliance (Legal Obligation)",
       "• Complying with licensing and regulatory requirements",
@@ -85,7 +85,7 @@ const policySections = [
     title: "4. Legal Basis for Processing",
     content: [
       "We process your personal data on the following legal bases:",
-      "• Contract Performance: To fulfill our service agreement and booking terms",
+      "• Contract Performance: To fulfil our service agreement and booking terms",
       "• Legitimate Interests: To operate our business efficiently, improve services, and ensure security",
       "• Consent: For marketing communications, location tracking, and optional services",
       "• Legal Obligation: To comply with UK laws, regulations, and licensing requirements",
@@ -106,7 +106,7 @@ const policySections = [
       "5.2 Business Partners",
       "• Hotels, airlines, and travel agencies (with your explicit consent)",
       "• Corporate clients for business travel coordination",
-      "• Event organizers and wedding planners",
+      "• Event organisers and wedding planners",
       "• Vehicle maintenance and insurance providers",
       "",
       "5.3 Legal & Regulatory Authorities",
@@ -121,7 +121,7 @@ const policySections = [
   {
     title: "6. Data Security Measures",
     content: [
-      "We implement comprehensive technical and organizational security measures:",
+      "We implement comprehensive technical and organisational security measures:",
       "",
       "6.1 Technical Safeguards",
       "• 256-bit SSL encryption for all data transmission",
@@ -131,7 +131,7 @@ const policySections = [
       "• Intrusion detection and prevention systems",
       "• Automated backup and disaster recovery procedures",
       "",
-      "6.2 Organizational Measures",
+      "6.2 Organisational Measures",
       "• Role-based access controls and authentication",
       "• Regular staff training on data protection",
       "• Confidentiality agreements for all employees and contractors",
@@ -201,13 +201,13 @@ const policySections = [
       "9.1 Types of Cookies",
       "• Essential Cookies: Necessary for website functionality, booking process, and security",
       "• Performance Cookies: Collect anonymous usage statistics to improve our website",
-      "• Functionality Cookies: Remember your preferences and personalize your experience",
+      "• Functionality Cookies: Remember your preferences and personalise your experience",
       "• Marketing Cookies: Track visits across websites to deliver relevant advertisements",
       "",
       "9.2 Third-Party Cookies",
       "We use cookies from trusted third parties:",
-      "• Google Analytics: Website traffic analysis and user behavior insights",
-      "• Google Maps: Location services and route optimization",
+      "• Google Analytics: Website traffic analysis and user behaviour insights",
+      "• Google Maps: Location services and route optimisation",
       "• Payment Processors: Secure payment processing and fraud prevention",
       "• Social Media Platforms: Social sharing and login functionality",
       "",
@@ -225,7 +225,6 @@ const policySections = [
       "Some of our service providers are located outside the UK. When transferring data internationally, we ensure adequate protection through:",
       "• Adequacy Decisions: Countries deemed adequate by the UK government",
       "• Standard Contractual Clauses: UK ICO-approved contract terms",
-      "• Certification Schemes: Privacy frameworks like Privacy Shield successors",
       "• Explicit Consent: Where other safeguards are not available",
       "",
       "We maintain records of all international transfers and review adequacy determinations regularly."
@@ -245,7 +244,7 @@ const policySections = [
       "12.1 Location Data Usage",
       "• Accurate pickup and drop-off location identification",
       "• Real-time chauffeur dispatch and tracking",
-      "• Route optimization and traffic avoidance",
+      "• Route optimisation and traffic avoidance",
       "• Service area verification and pricing",
       "",
       "12.2 Location Settings",
@@ -266,7 +265,7 @@ const policySections = [
       "• Promotional offers and seasonal discounts",
       "• Customer satisfaction surveys",
       "• Industry news and travel tips",
-      "• Loyalty program benefits",
+      "• Loyalty programme benefits",
       "",
       "13.2 Opting Out",
       "You can unsubscribe from marketing communications:",
@@ -291,11 +290,11 @@ const policySections = [
     title: "15. Privacy by Design",
     content: [
       "We implement privacy by design principles:",
-      "• Data Minimization: Collect only necessary personal data",
+      "• Data Minimisation: Collect only necessary personal data",
       "• Purpose Limitation: Use data only for specified, legitimate purposes",
       "• Storage Limitation: Retain data only as long as necessary",
       "• Accuracy: Ensure data is accurate and up-to-date",
-      "• Security: Implement appropriate technical and organizational measures",
+      "• Security: Implement appropriate technical and organisational measures",
       "• Accountability: Demonstrate compliance with data protection principles"
     ]
   },
@@ -325,23 +324,23 @@ const policySections = [
   {
     title: "18. Contact Information & Data Protection Officer",
     content: [
-      "For privacy-related inquiries, to exercise your rights, or to contact our Data Protection Officer:",
+      "For privacy-related enquiries, to exercise your rights, or to contact our Data Protection Officer:",
       "",
       "Data Protection Officer",
-      "Quickoo PVT LTD",
-      "450 bath road, Longford",
-      "London, Heathrow, UB70EB",
+      "Quickoo Private Limited",
+      "450 Bath Road, Longford",
+      "Heathrow, UB7 0EB",
       "",
       "Email: privacy@quickoo.co.uk",
       "Phone: 020 3576 1617",
       "Response Time: Within 1 month",
       "",
       "Customer Service: support@quickoo.co.uk",
-      "Website: www.quickoo.co.uk/privacy"
+      "Website: www.quickoo.co.uk/privacy-policy"
     ]
   },
   {
-    title: "20. Accessibility",
+    title: "19. Accessibility",
     content: [
       "This Privacy Policy is available in alternative formats for individuals with disabilities. We can provide:",
       "• Large print versions",

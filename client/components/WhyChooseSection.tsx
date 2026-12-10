@@ -42,7 +42,7 @@ const FEATURES = [
   },
   {
     icon: Users,
-    title: "Personalized Service",
+    title: "Personalised Service",
     description: "Each reservation will be tailor-made to match your individual travel needs, preferences, and schedules.",
     accent: "from-blue-500/90 via-cyan-400/80 to-blue-500/70",
     shadowColor: "rgba(59, 130, 246, 0.4)",
@@ -164,10 +164,7 @@ export const WhyChooseSection = () => {
                       className={`absolute inset-0 flex flex-col items-center justify-center rounded-2xl bg-gradient-to-br ${feature.accent} p-4 text-center text-white [backface-visibility:hidden] [transform:rotateY(180deg)]`}
                       style={{ boxShadow: `0 18px 55px ${feature.shadowColor}` }}
                     >
-                      <span className="font-montserrat text-sm font-bold leading-snug">
-                        {feature.title}
-                      </span>
-                      <span className="mt-3 font-inter text-xs leading-relaxed text-white/95">
+                      <span className="font-inter text-xs leading-relaxed text-white/95">
                         {feature.description}
                       </span>
                     </span>

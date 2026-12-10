@@ -25,6 +25,7 @@ type Service = {
   highlight: string;
   features: string[];
   accent: string;
+  tagline: string;
   premium?: string;
 };
 
@@ -36,7 +37,7 @@ const SERVICES: Service[] = [
     highlight: "Flight Monitoring",
     features: [
       "VIP meet & greet",
-      "One hour complementary wait",
+      "One hour complimentary wait",
       "Real-time tracking",
       "Luggage care",
       "Power & Wi-Fi",
@@ -44,6 +45,7 @@ const SERVICES: Service[] = [
     ],
     accent: "from-sky-500/90 via-sky-400/80 to-sky-500/70",
     image: "/banner_images/image-7.png",
+    tagline: "Every flight tracked, every arrival met.",
     premium: "Your schedule comes first: 1 hour complimentary wait time with advanced flight monitoring.",
   },
   {
@@ -58,6 +60,7 @@ const SERVICES: Service[] = [
     ],
     accent: "from-indigo-500/90 via-blue-500/80 to-indigo-500/70",
     image: "/home/Corporate Travel.png",
+    tagline: "Punctual, discreet business travel.",
   },
 
   {
@@ -74,6 +77,7 @@ const SERVICES: Service[] = [
     ],
     accent: "from-fuchsia-500/90 via-purple-500/80 to-fuchsia-500/70",
     image: "/home/Special Events.jpg",
+    tagline: "Arrive in style, leave on schedule.",
   },
 
   {
@@ -89,6 +93,7 @@ const SERVICES: Service[] = [
     ],
     accent: "from-emerald-500/90 via-green-500/80 to-emerald-500/70",
     image: "/banner_images/image-10.jpeg",
+    tagline: "London's landmarks, at your own pace.",
   },
 ];
 
@@ -173,7 +178,7 @@ export const ServicesOverviewSection = () => {
                 "Flight monitoring to provide timely collection with necessary adjustments.",
                 "Meet and greet service with a professional chauffeur's assistance.",
                 "Door-to-door transfers with the assistance of your luggage.",
-                "Comfortable executive vehicles for all individual/family/business travelers.",
+                "Comfortable executive vehicles for all individual/family/business travellers.",
                 "Reliable transfers to/from all major airports in the UK."
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-3 group">
@@ -326,7 +331,7 @@ export const ServicesOverviewSection = () => {
                             Learn More
                           </p>
                           <p className="text-sm font-montserrat font-semibold text-dark">
-                            Luxury Travel, Perfectly Managed.
+                            {service.tagline}
                           </p>
                         </div>
                         <div className="flex cursor-pointer items-center gap-2 rounded-full bg-gradient-to-r from-[#0f1801] via-[#2a4204] to-[#487307] px-4 py-2 text-sm font-semibold text-white shadow-md transition-all hover:scale-105 hover:shadow-lg">

@@ -14,6 +14,10 @@ import {
 import { CITY_ATTRACTIONS } from "@/lib/constants";
 import { SectionChip } from "@/components/SectionChip";
 
+// Only these landmark names take "the" in a sentence ("the British Museum",
+// but "Big Ben", "Tower Bridge", "Westminster Abbey", "St Paul's Cathedral").
+const ATTRACTIONS_WITH_ARTICLE = new Set(["british-museum", "tower-of-london", "london-eye"]);
+
 export default function CityTourDetail() {
     const { attractionId } = useParams<{ attractionId: string }>();
     const navigate = useNavigate();
@@ -167,7 +171,7 @@ export default function CityTourDetail() {
                                 {[
                                     { icon: Clock, title: "Punctuality", desc: "Our chauffeurs arrive 15 minutes early." },
                                     { icon: ShieldCheck, title: "Safety First", desc: "Rigorous vehicle checks and DBS-verified drivers." },
-                                    { icon: Star, title: "Excellence", desc: "Tailored routes to avoid congestion and maximize views." }
+                                    { icon: Star, title: "Excellence", desc: "Tailored routes to avoid congestion and maximise views." }
                                 ].map((item, i) => (
                                     <div key={i} className="flex items-center gap-6 p-6 rounded-2xl bg-white border border-slate-50 transition-all hover:border-[#8fe00f]/30 hover:shadow-md">
                                         <div className="w-14 h-14 rounded-full bg-slate-50 flex items-center justify-center shrink-0">
@@ -202,7 +206,7 @@ export default function CityTourDetail() {
                                 </div>
 
                                 <p className="text-white/70 font-inter">
-                                    Book your luxury chauffeur-driven tour of the {attraction.name} and other iconic London landmarks.
+                                    Book your luxury chauffeur-driven tour of {ATTRACTIONS_WITH_ARTICLE.has(attraction.id) ? "the " : ""}{attraction.name} and other iconic London landmarks.
                                 </p>
 
                                 <div className="space-y-4">

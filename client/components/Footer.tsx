@@ -67,7 +67,7 @@ export const Footer = () => {
                     Whether you're travelling alone, with colleagues, family or VIPs, we have an extensive range of luxury vehicles that can accommodate your travels in any way you need. From executive saloons to luxury SUVs to spacious MPVs, all vehicles are selected based on their superior comfort, style and reliability.
                   </p>
                   <p className="text-sm sm:text-base text-white/90 leading-relaxed">
-                    Book your next trip as an opportunity for you to see how great the difference between a premium luxury chauffeur service in London is. With our exceptional fleet of luxury vehicles, our experienced chauffeurs and a commitment to customer service, every trip that you take with us will be as close to a first-class experience as possible.
+                    Book your next trip and see the difference a premium chauffeur service makes. With our exceptional fleet of luxury vehicles, our experienced chauffeurs and a commitment to customer service, every trip that you take with us will be as close to a first-class experience as possible.
                   </p>
                 </div>
               </div>
@@ -127,8 +127,7 @@ export const Footer = () => {
               </span> */}
             </div>
             <p className="text-sm text-white/70">
-              Precision chauffeur experiences orchestrated across continents with
-              hospitality-grade detail.
+              Professional chauffeur service across London and the UK.
             </p>
             <div className="flex gap-3">
               {[Facebook, Instagram, XIcon, Linkedin].map((Icon, index) => (
@@ -203,7 +202,7 @@ export const Footer = () => {
                 <li className="flex items-center gap-3">
                   <Mail className="h-4 w-4 text-gold" />
                   <a
-                    href="mailto:hello@xchauffur.com"
+                    href="mailto:info@quickoo.co.uk"
                     className="transition hover:text-white"
                   >
                     info@quickoo.co.uk
@@ -211,7 +210,7 @@ export const Footer = () => {
                 </li>
                 <li className="flex items-start gap-3">
                   <MapPin className="h-4 w-4 text-gold mt-1" />
-                  <span>450 bath road, Longford, London,Heathrow, UB70EB</span>
+                  <span>450 Bath Road, Longford, Heathrow, UB7 0EB</span>
                 </li>
               </ul>
             </div>
@@ -240,7 +239,7 @@ export const Footer = () => {
         </div>
 
         <div className="border-t border-white/10 pt-6 text-xs sm:text-sm text-white/60 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-          <p>© 2025 Quickoo PVT LTD. All Rights Reserved.</p>
+          <p>© {new Date().getFullYear()} Quickoo Private Limited. All Rights Reserved.</p>
           <div className="flex flex-wrap gap-2 sm:gap-4">
             {PAGES.map((page) => (
               <Link key={page.href} to={page.href} className="transition hover:text-white">

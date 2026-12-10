@@ -81,12 +81,12 @@ export const GetQuotesSection = ({
       <div className={cn(variant === "landing" ? "mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8" : "section-container")}>
         <div className="mb-10 space-y-3 text-center sm:mb-12">
           {variant === "site" && <SectionChip title="Get Quotes" />}
-          <h2 className="font-montserrat text-3xl font-semibold text-dark sm:text-4xl md:text-5xl">
+          <h1 className="font-montserrat text-3xl font-semibold text-dark sm:text-4xl md:text-5xl">
             Check your journey{" "}
             <span className="bg-gradient-to-r from-[#0f1801] via-[#2a4204] to-[#487307] bg-clip-text text-transparent">
               price
             </span>
-          </h2>
+          </h1>
           <p className="mx-auto max-w-2xl font-inter text-base text-gray-600 sm:text-lg">
             Luxury Chauffeur Service. Enter pickup and drop-off to see vehicle prices only. This is not a booking.
           </p>

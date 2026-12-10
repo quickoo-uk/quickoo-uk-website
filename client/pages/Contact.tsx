@@ -336,7 +336,7 @@ export default function ContactPage() {
                   </div>
 
                   <p className="text-slate-600 font-inter leading-relaxed">
-                    Connect instantly with our flagship desk at Heathrow. We handle multi-city itineraries, VIP arrivals, and urgent amendments with absolute discretion.
+                    Connect instantly with our team at Heathrow. We handle multi-city itineraries, VIP arrivals, and urgent amendments with absolute discretion.
                   </p>
 
                   <div className="pt-6 border-t border-slate-100 grid grid-cols-2 gap-4">
@@ -638,11 +638,11 @@ export default function ContactPage() {
                   </div>
                 </div>
                 <p className="text-slate-600">
-                  Expect a personalized response within two hours during business hours and prompt
+                  Expect a personalised response within two hours during business hours and prompt
                   follow-ups for complex itineraries.
                 </p>
                 <div className="rounded-2xl bg-slate-50 p-4 text-sm text-slate-600">
-                  <p>450 bath road, Longford, London,Heathrow, UB70EB</p>
+                  <p>450 Bath Road, Longford, Heathrow, UB7 0EB</p>
                   <p className="mt-2">24/7 support • Global clientele • Discreet, secure service</p>
                 </div>
               </div>
@@ -668,7 +668,7 @@ export default function ContactPage() {
                 </p>
                 <div className="flex items-center gap-3 text-sm text-slate-500">
                   <ShieldCheck className="h-5 w-5 text-gold" />
-                  ISO-aligned safety protocols & NDA-backed chauffeurs
+                  Licensed, background-checked chauffeurs
                 </div>
               </div>
             </div>
@@ -684,7 +684,7 @@ export default function ContactPage() {
               Frequently asked questions
             </h2>
             <p className="text-slate-600">
-              Inspired by Quickoo’s concierge knowledge base—here are the answers travelers ask most.
+              Inspired by Quickoo’s concierge knowledge base—here are the answers travellers ask most.
             </p>
           </div>
           <div className="grid gap-6 lg:grid-cols-2">
@@ -705,19 +705,15 @@ export default function ContactPage() {
         <div className="section-container grid gap-10 lg:grid-cols-[0.9fr_1.1fr] items-center">
           <div className="space-y-6">
             <p className="text-md uppercase tracking-[0.4em] text-slate-500">
-              Visit our flagship lounge
+              Our office
             </p>
             <h2 className="text-3xl sm:text-4xl font-montserrat font-semibold text-slate-900">
-              Meet us at Heathrow
+              Find us at Heathrow
             </h2>
-            <p className="text-slate-600">
-              Drop in for itinerary planning, meet your chauffeur, or experience our latest eco-luxury
-              fleet. Complimentary refreshments and meeting pods available for account holders.
-            </p>
             <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-[0_30px_90px_rgba(15,23,42,0.08)] space-y-4">
               <div className="flex items-center gap-3 text-sm text-slate-500">
                 <MapPin className="h-5 w-5 text-gold" />
-                450 bath road, Longford, London,Heathrow, UB70EB
+                450 Bath Road, Longford, Heathrow, UB7 0EB
               </div>
               <div className="flex items-center gap-3 text-sm text-slate-500">
                 <Phone className="h-5 w-5 text-gold" />
@@ -731,7 +727,7 @@ export default function ContactPage() {
           </div>
           <div className="h-[420px] rounded-[32px] overflow-hidden border border-slate-200 shadow-[0_40px_140px_rgba(15,23,42,0.1)]">
             <iframe
-              title="Quickoo Heathrow Lounge"
+              title="Quickoo office, Heathrow"
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2484.703811061033!2d-0.47560220000000003!3d51.48195080000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876718619b70ac9%3A0x323bebac9f3831f6!2sHeathrow%2C%20450%20Bath%20Rd%2C%20Longford%2C%20Harmondsworth%2C%20West%20Drayton%20UB7%200EB%2C%20UK!5e0!3m2!1sen!2sin!4v1775389465641!5m2!1sen!2sin"
               width="100%"
               height="100%"
@@ -752,7 +748,7 @@ export default function ContactPage() {
               Message Received
             </DialogTitle>
             <DialogDescription className="text-white/80 font-inter">
-              Your inquiry has been sent to our flagship concierge desk.
+              Your enquiry has been sent to our concierge team.
             </DialogDescription>
           </div>
           <div className="p-8 space-y-6">

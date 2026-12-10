@@ -198,21 +198,21 @@ export const FLEET_VEHICLES: FleetVehicle[] = [
     amenities: FLEET_CARD_AMENITIES,
   },
   {
-    id: "bentley-mulsanne",
-    name: "Bentley Mulsanne",
+    id: "mercedes-maybach-s-class",
+    name: "Mercedes-Maybach S-Class",
     classLabel: "Prestige Saloon",
-    image: "/cars_images/bentley-mulsanne.webp",
+    image: "/cars_images/s-class.webp",
     passengers: 3,
     guests: "Up to 3 guests",
     luggage: "2 standard bags",
     bestFor: "Occasions that require distinction",
     summary:
-      "A hand-built Bentley for guests who want a rarer presence: private dinners, ceremonial arrivals, and prestige chauffeur hire.",
+      "The Maybach edition of the S-Class for guests who want a rarer presence: private dinners, ceremonial arrivals, and prestige chauffeur hire.",
     details: [
-      "The Mulsanne is requested when the journey itself should feel as considered as the occasion it serves.",
+      "The Maybach is requested when the journey itself should feel as considered as the occasion it serves.",
     ],
     highlights: [
-      "Handcrafted cabin",
+      "Extended rear cabin",
       "Deep leather seating",
       "Whisper-quiet ride",
       "Bespoke interior finishes",
@@ -227,7 +227,7 @@ export const FLEET_VEHICLES: FleetVehicle[] = [
   },
   {
     id: "rolls-royce-phantom",
-    name: "Rolls Royce Phantom VIII",
+    name: "Rolls-Royce Phantom Series II",
     classLabel: "Ceremonial Saloon",
     image: "/cars_images/rolls-royce.webp",
     passengers: 3,
@@ -235,7 +235,7 @@ export const FLEET_VEHICLES: FleetVehicle[] = [
     luggage: "2 standard bags",
     bestFor: "The most formal arrivals",
     summary:
-      "The Phantom VIII is the ceremonial choice: a composed, formal saloon for weddings, state-level collections, and private evenings.",
+      "The Phantom Series II is the ceremonial choice: a composed, formal saloon for weddings, state-level collections, and private evenings.",
     details: [
       "Reserved for occasions where the arrival should be remembered, with a chauffeur trained for the highest standard of discretion.",
     ],

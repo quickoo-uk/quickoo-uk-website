@@ -149,7 +149,7 @@ export default function FAQ() {
 
                 <div className="section-container relative z-10 w-full pt-20 pb-10">
                     <div className="mx-auto max-w-3xl text-center space-y-8">
-                        <SectionChip title="Help Center" icon={HelpCircle} />
+                        <SectionChip title="Help Centre" icon={HelpCircle} />
 
                         <h1 className="font-montserrat text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-slate-900">
                             How can we <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0f1801] via-[#2a4204] to-[#487307]">help you?</span>

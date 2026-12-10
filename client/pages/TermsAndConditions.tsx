@@ -74,7 +74,7 @@ const sections = [
     content: [
       "We strive to provide punctual, professional service. However, delays may occur due to traffic, weather, or unforeseen circumstances.",
       "Our chauffeurs are professionally licensed and insured. All vehicles are regularly maintained and inspected.",
-      "Passengers are responsible for their conduct. We reserve the right to refuse service or terminate a journey if behavior is inappropriate.",
+      "Passengers are responsible for their conduct. We reserve the right to refuse service or terminate a journey if behaviour is inappropriate.",
       "Smoking is prohibited in all vehicles. Consumption of alcohol is permitted only in vehicles equipped for such service.",
     ],
   },
@@ -110,7 +110,7 @@ const sections = [
     content: [
       "All content on the Quickoo website and mobile app, including logos, text, and images, is protected by copyright.",
       "You may not reproduce, distribute, or create derivative works from our content without written permission.",
-      "The Quickoo name and logo are trademarks and may not be used without authorization.",
+      "The Quickoo name and logo are trademarks and may not be used without authorisation.",
     ],
   },
   {
@@ -421,7 +421,7 @@ export default function TermsAndConditionsPage() {
                 </div>
                 <div className="rounded-2xl bg-slate-50 p-4">
                   <p className="text-xs uppercase tracking-[0.4em] text-slate-500 mb-2">Last Updated</p>
-                  <p className="font-semibold text-slate-900">January 2025</p>
+                  <p className="font-semibold text-slate-900">10 December 2026</p>
                 </div>
               </div>
             </div>
@@ -448,7 +448,7 @@ export default function TermsAndConditionsPage() {
             </p>
             <div className="grid gap-4">
               <div className="rounded-2xl border border-dark/10 bg-white/80 px-5 py-4 shadow-sm">
-                <p className="text-xs uppercase tracking-[0.4em] text-gray-500">Legal Inquiries</p>
+                <p className="text-xs uppercase tracking-[0.4em] text-gray-500">Legal Enquiries</p>
                 <p className="text-lg font-semibold text-dark">legal@quickoo.co.uk</p>
               </div>
               <div className="rounded-2xl border border-dark/10 bg-white/80 px-5 py-4 shadow-sm">

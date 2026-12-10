@@ -10,13 +10,13 @@ const PROFESSIONAL_FEATURES = [
     },
     {
         icon: Zap,
-        title: "Real-Time Challenges in Route",
-        description: "Our chauffeurs monitor the traffic conditions in real-time. The AI-powered machine provides a real-time weather update.",
+        title: "Real-Time Route Monitoring",
+        description: "Our chauffeurs monitor traffic conditions in real time.",
     },
     {
         icon: Award,
         title: "Premium Vehicle Quality",
-        description: "Get the best and advanced interior of the vehicles and luxury features while travelling.",
+        description: "Relax in a modern, premium interior with luxury features throughout your journey.",
     },
     {
         icon: Clock,
@@ -26,7 +26,7 @@ const PROFESSIONAL_FEATURES = [
     {
         icon: Shield,
         title: "Premium Hospitality",
-        description: "Get discretion and professionalism at every minute since you receive the service.",
+        description: "Discretion and professionalism from the moment your chauffeur arrives.",
     },
 ];
 
@@ -90,9 +90,9 @@ export const ProfessionalismSection = () => {
                 >
                     <SectionChip title="Driven by Professionalism" />
                     <h2 className="text-3xl sm:text-4xl md:text-5xl font-montserrat font-semibold text-dark">
-                        Luxury Airport Transfers{" "}
+                        Why Travellers{" "}
                         <span className="bg-gradient-to-r from-[#0f1801] via-[#2a4204] to-[#487307] bg-clip-text text-transparent">
-                            Powered by Excellence
+                            Choose Quickoo
                         </span>
                     </h2>
                     <p className="text-base sm:text-lg font-inter text-gray-600 max-w-3xl mx-auto">

@@ -33,7 +33,7 @@ const safetyFeatures = [
     {
         icon: Users,
         title: "Vetted Chauffeurs",
-        description: "Every Chauffeur undergoes comprehensive background checks and continuous safety training.",
+        description: "Every chauffeur undergoes comprehensive background checks and continuous safety training.",
     },
 ];
 
@@ -50,19 +50,14 @@ const ukCompliance = [
         standard: "UK GDPR 2018",
     },
     {
-        title: "PHV License Compliance",
-        description: "All vehicles and chauffeurs hold valid Private Hire Vehicle licenses from local licensing authorities.",
+        title: "PHV Licence Compliance",
+        description: "All vehicles and chauffeurs hold valid Private Hire Vehicle licences from local licensing authorities.",
         standard: "PHV Licensed",
     },
     {
-        title: "FCA Regulated Insurance",
-        description: "Comprehensive commercial insurance regulated by the Financial Conduct Authority.",
-        standard: "FCA Regulated",
-    },
-    {
-        title: "DVSA & MOT Certified",
-        description: "Regular vehicle inspections by Chauffeurs and Vehicle Standards Agency with valid MOT certificates.",
-        standard: "DVSA Approved",
+        title: "MOT & licensing checks",
+        description: "All vehicles hold a valid MOT and are inspected as part of their private hire vehicle licensing.",
+        standard: "MOT & Licensing",
     },
 ];
 
@@ -359,7 +354,7 @@ export default function SafetyFirstPage() {
                         Experience safety-first luxury travel
                     </h2>
                     <p className="text-lg text-white/90 max-w-2xl mx-auto">
-                        Book with confidence knowing every journey is protected by ISO-certified safety protocols and real-time monitoring.
+                        Book with confidence knowing every journey is supported by licensed, vetted chauffeurs and real-time monitoring.
                     </p>
                     <div className="flex flex-wrap gap-4 justify-center">
                         <Link to="/#home-booking">

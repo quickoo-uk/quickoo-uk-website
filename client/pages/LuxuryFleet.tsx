@@ -22,13 +22,13 @@ const fleetCategories = [
     {
         title: "Mercedes-Benz E-Class",
         description: "The Mercedes-Benz E-Class is an excellent option for business executives conducting business travel and for people needing London Airport Transfers.",
-        features: ["Large or extensive corporate transfers", "Airport transfer services to/from the", "Corporate meeting transportation to/from the", "Hotel transfers"],
+        features: ["Everyday business travel", "Airport transfers to and from London airports", "Corporate meetings and roadshows", "Hotel transfers"],
         image: "/fleet/e-class.png", // Placeholder path
     },
     {
         title: "Mercedes-Benz S-Class",
         description: "The S-Class is the ultimate vehicle for a travelling executive. The S-Class is designed for VIPs such as diplomats and leaders of Fortune 500 companies.",
-        features: ["Travelling executives", "VIP transportation", "Corporate function transportation", "Luxury travelling businessmen"],
+        features: ["Travelling executives", "VIP transportation", "Corporate function transportation", "Business travellers"],
         image: "/fleet/s-class.png", // Placeholder path
     },
     {
@@ -46,7 +46,7 @@ const fleetCategories = [
     {
         title: "Luxury MPVs",
         description: "Our executive MPVs offer huge space and comfort for larger groups and have plenty of room for luggage. Our executive MPVs are the perfect solution for conferences, sporting events, family holidays or business travel throughout the UK.",
-        features: ["Zero emissions", "Silent Cabin", "Advanced Tech", "Sustainable Materials"],
+        features: ["Group airport transfers", "Family travel", "Conferences and events", "Long-distance UK journeys"],
         image: "/fleet/v-class.png", // Placeholder path
     },
 ];
@@ -148,7 +148,7 @@ export default function LuxuryFleetPage() {
                                     </span>
                                 </h1>
                                 <p className="text-base sm:text-lg text-slate-600 font-inter leading-relaxed">
-                                    Every trip you take is important, so your vehicle choice is important. Our Luxury Fleet has been hand-picked to create a first-class travel experience for business executives, large groups travelling through airports, VIPs and special occasions. All of our luxury fleet vehicles, including stylish saloons, spacious SUV’s and MPV’s (multipurpose vehicles), offer the highest level of refined comfort, current technology and dependable reliability.
+                                    Every trip you take is important, so your vehicle choice is important. Our Luxury Fleet has been hand-picked to create a first-class travel experience for business executives, large groups travelling through airports, VIPs and special occasions. All of our luxury fleet vehicles, including stylish saloons, spacious SUVs and MPVs (multipurpose vehicles), offer the highest level of refined comfort, current technology and dependable reliability.
                                 </p>
 
                                 <div className="flex flex-wrap gap-4">
@@ -199,7 +199,7 @@ export default function LuxuryFleetPage() {
                             Discover Our Premium Luxury Fleet
                         </h2>
                         <p className="text-lg text-slate-600 max-w-3xl mx-auto">
-                            All the vehicles in our hands have top-of-the-line maintenance, advanced vehicle features, and the latest safety equipment to provide you with the best travel experience possible, no matter why you are travelling.
+                            Every vehicle in our fleet is professionally maintained, with advanced vehicle features and the latest safety equipment to provide you with the best travel experience possible, no matter why you are travelling.
                         </p>
                     </div>
 
@@ -265,7 +265,7 @@ export default function LuxuryFleetPage() {
                             Luxury Travel for Every Journey
                         </h2>
                         <p className="text-lg text-slate-600 max-w-3xl mx-auto">
-                            Every trip can be considered an experience that allows us to travel from one destination to another based on our current situation.
+                            Every journey matters, and the right vehicle makes all the difference.
                         </p>
                     </div>
 
@@ -398,7 +398,7 @@ export default function LuxuryFleetPage() {
                         Travel in Ultimate Comfort
                     </h2>
                     <p className="text-lg text-white/90 max-w-2xl mx-auto">
-                        Get your ride fixed with our meticulously maintained fleet. Make a reservation for your next journey today.
+                        Reserve your journey with our meticulously maintained fleet. Make a reservation for your next journey today.
                     </p>
                     <div className="flex flex-wrap gap-4 justify-center">
                         <Link to="/#home-booking">

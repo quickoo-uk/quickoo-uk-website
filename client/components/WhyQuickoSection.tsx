@@ -78,7 +78,7 @@ export const WhyQuickoSection = () => {
                                 We are a full-service luxury chauffeur company that prides itself on providing comfort, reliability, and professionalism.
                             </p>
                             <p className="text-sm sm:text-base font-inter text-gray-600">
-                                Join thousands of satisfied clients from all over the world who use Quickoo for all of their executive travel needs, airport transfers, corporate transportation, and special events. Every trip with Quickoo is designed to provide you with a smooth, stylish and dependable chauffeur experience.
+                                Join the clients from the UK and abroad who trust Quickoo for all of their executive travel needs, airport transfers, corporate transportation, and special events. Every trip with Quickoo is designed to provide you with a smooth, stylish and dependable chauffeur experience.
                             </p>
                         </div>
 

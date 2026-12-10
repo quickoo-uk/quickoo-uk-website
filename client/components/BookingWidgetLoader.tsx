@@ -51,9 +51,19 @@ const BookingWidgetLoader = ({
   useEffect(() => {
     if (!loaded) return;
 
+    // The widget may render inside a shadow root, so search those too.
+    const collectToasts = (root: ParentNode, out: HTMLElement[]) => {
+      root.querySelectorAll("app-toast").forEach((t) => out.push(t as HTMLElement));
+      root.querySelectorAll("*").forEach((node) => {
+        const shadow = (node as HTMLElement).shadowRoot;
+        if (shadow) collectToasts(shadow, out);
+      });
+    };
+
     const syncToasts = () => {
-      document.querySelectorAll("booking-widget app-toast").forEach((toast) => {
-        const el = toast as HTMLElement;
+      const toasts: HTMLElement[] = [];
+      document.querySelectorAll("booking-widget").forEach((w) => collectToasts(w, toasts));
+      toasts.forEach((el) => {
         if (el.textContent?.includes("Default Toast Message")) {
           el.style.display = "none";
         } else {
