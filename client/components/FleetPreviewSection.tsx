@@ -6,7 +6,7 @@ const FLEET_SERVICES = [
   {
     id: "corporate-travel",
     title: "Corporate Travel",
-    image: "/banner_images/image-4.png",
+    image: "/banner_images/corporate-travel-city.webp",
     description: (
       <>
         <p>
