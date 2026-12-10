@@ -18,7 +18,7 @@ const FLEET_SERVICES = [
   {
     id: "event-chauffeur",
     title: "Event Chauffeur Services",
-    image: "/banner_images/image-3.png",
+    image: "/banner_images/event-chauffeur-hotel.webp",
     description: (
       <>
         <p>
