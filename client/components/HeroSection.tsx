@@ -1,4 +1,4 @@
-import { ArrowUpRight, Sparkles } from "lucide-react";
+﻿import { ArrowUpRight, Sparkles } from "lucide-react";
 import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 
@@ -16,7 +16,7 @@ export const HeroSection = () => {
       {/* ================= Banner ================= */}
       <section className="relative w-full overflow-hidden bg-[#1b1c1d] max-sm:flex max-sm:min-h-[58vh] max-sm:items-center">
         {/* Desktop: car visual anchored to the right */}
-        <div className="pointer-events-none absolute inset-y-0 right-0 hidden lg:flex lg:items-center w-[54%]">
+        <div className="pointer-events-none absolute inset-y-0 right-0 hidden lg:flex lg:items-center w-[57%]">
           <img
             src="/home/fleet-2026-hero.webp"
             alt="Quickoo chauffeur fleet: Mercedes-Benz E-Class, S-Class and V-Class"
@@ -34,10 +34,10 @@ export const HeroSection = () => {
           <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#1b1c1d] to-transparent" />
         </div>
 
-        <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid items-center gap-10 pt-28 pb-14 lg:grid-cols-2 lg:gap-16 lg:pt-36 lg:pb-32 lg:min-h-[42rem] max-sm:gap-5 max-sm:pt-20 max-sm:pb-4">
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:mx-0 lg:max-w-none lg:pl-12 lg:pr-8 xl:pl-16 2xl:pl-24">
+          <div className="grid items-center gap-10 pt-14 pb-14 lg:grid-cols-2 lg:gap-12 lg:pt-12 lg:pb-14 max-sm:gap-5 max-sm:pt-10 max-sm:pb-4">
             {/* Text content */}
-            <div className="flex w-full flex-col items-center space-y-7 text-center lg:items-start lg:text-left">
+            <div className="flex w-full flex-col items-center space-y-6 lg:space-y-5 text-center lg:items-start lg:text-left">
               <motion.div
                 initial={{ opacity: 0, scale: 0.9 }}
                 animate={{ opacity: 1, scale: 1 }}
