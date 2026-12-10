@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useState } from "react";
 import { useLocation } from "react-router-dom";
 
-// Festive "falling decorations" shown for 5 seconds when someone opens the site.
+// Festive "falling decorations" shown for 10 seconds when someone opens the site.
 // Runs once per page load (this component sits outside <Routes>), never blocks
 // clicks, and switches itself off automatically after 29 December 2026.
 
 const LAST_DAY_END = Date.UTC(2026, 11, 30, 0, 0, 0); // end of 29 Dec 2026 (UK time = GMT)
-const SHOW_MS = 5000;
+const SHOW_MS = 10000;
 const ITEMS = ["⭐", "🌟", "🍬", "🍭", "🍒", "❄️", "🎁", "🎄", "🔔", "❄️", "⭐", "🍒"];
 const COUNT = 42;
 
@@ -37,8 +37,8 @@ export const ChristmasFall = () => {
         char: ITEMS[i % ITEMS.length],
         left: Math.random() * 100,
         size: 24 + Math.random() * 22,
-        delay: Math.random() * 1.8,
-        duration: 2.4 + Math.random() * 1.2,
+        delay: Math.random() * 3,
+        duration: 5 + Math.random() * 2,
         drift: (Math.random() - 0.5) * 120,
         spin: (Math.random() - 0.5) * 540,
       })),

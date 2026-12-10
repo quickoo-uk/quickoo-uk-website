@@ -15,16 +15,6 @@ export const HeroSection = () => {
     <>
       {/* ================= Banner ================= */}
       <section className="relative w-full overflow-hidden bg-[#1b1c1d] max-sm:flex max-sm:min-h-[58vh] max-sm:items-center">
-        {/* Mobile only: full-bleed background photo behind the compact hero */}
-        <div className="absolute inset-0 sm:hidden">
-          <img
-            src="/home/fleet-2026-hero.webp"
-            alt="Quickoo chauffeur fleet: Mercedes-Benz E-Class, S-Class and V-Class"
-            className="h-full w-full object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/60 to-black/85" />
-        </div>
-
         {/* Desktop: car visual anchored to the right */}
         <div className="pointer-events-none absolute inset-y-0 right-0 hidden lg:flex lg:items-center w-[54%]">
           <img
@@ -120,14 +110,14 @@ export const HeroSection = () => {
               initial={{ opacity: 0, scale: 1.05 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.9, delay: 0.3 }}
-              className="relative hidden w-full sm:block lg:hidden"
+              className="relative w-full lg:hidden"
             >
+              {/* Whole photo, so all three cars stay visible on phones and tablets */}
               <img
                 src="/home/fleet-2026-hero.webp"
                 alt="Quickoo chauffeur fleet: Mercedes-Benz E-Class, S-Class and V-Class"
-                className="h-56 w-full rounded-2xl object-cover object-center sm:h-72"
+                className="h-auto w-full rounded-2xl"
               />
-              <div className="pointer-events-none absolute inset-0 rounded-2xl bg-gradient-to-t from-[#1b1c1d]/70 via-transparent to-transparent" />
             </motion.div>
           </div>
         </div>
