@@ -11,6 +11,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ScrollManager } from "@/components/ScrollManager";
 import { SeoManager } from "@/components/SeoManager";
+import { ChristmasFall } from "@/components/ChristmasFall";
 import { BookingProvider } from "@/contexts/BookingContext";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
@@ -97,6 +98,7 @@ export default function App() {
         <Sonner />
         <BrowserRouter>
           <ScrollManager />
+          <ChristmasFall />
           <Routes>
             <Route
               path="/"
