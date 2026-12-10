@@ -14,27 +14,34 @@ export const HeroSection = () => {
   return (
     <>
       {/* ================= Banner ================= */}
-      <section className="relative w-full overflow-hidden bg-black max-sm:flex max-sm:min-h-[58vh] max-sm:items-center">
+      <section className="relative w-full overflow-hidden bg-[#1b1c1d] max-sm:flex max-sm:min-h-[58vh] max-sm:items-center">
         {/* Mobile only: full-bleed background photo behind the compact hero */}
         <div className="absolute inset-0 sm:hidden">
           <img
-            src="/home/s-class-2026-hero-right.png"
-            alt="Mercedes-Benz S-Class chauffeur car"
+            src="/home/fleet-2026-hero.webp"
+            alt="Quickoo chauffeur fleet: Mercedes-Benz E-Class, S-Class and V-Class"
             className="h-full w-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/60 to-black/85" />
         </div>
 
         {/* Desktop: car visual anchored to the right */}
-        <div className="pointer-events-none absolute inset-y-0 right-0 hidden lg:block w-[62%]">
+        <div className="pointer-events-none absolute inset-y-0 right-0 hidden lg:flex lg:items-center w-[54%]">
           <img
-            src="/home/s-class-2026-hero-right.png"
-            alt="Mercedes-Benz S-Class chauffeur car"
-            className="h-full w-full object-cover object-left"
+            src="/home/fleet-2026-hero.webp"
+            alt="Quickoo chauffeur fleet: Mercedes-Benz E-Class, S-Class and V-Class"
+            className="w-full h-auto object-contain"
+            style={{
+              WebkitMaskImage: "linear-gradient(to bottom, transparent, black 12%, black 88%, transparent), linear-gradient(to right, transparent, black 15%, black 96%, transparent)",
+              WebkitMaskComposite: "source-in",
+              maskImage: "linear-gradient(to bottom, transparent, black 12%, black 88%, transparent), linear-gradient(to right, transparent, black 15%, black 96%, transparent)",
+              maskComposite: "intersect",
+            }}
           />
           {/* Blend the image into the black panel */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/45 to-transparent" />
-          <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-black to-transparent" />
+          <div className="absolute inset-y-0 left-0 w-1/5 bg-gradient-to-r from-[#1b1c1d] to-transparent" />
+          <div className="absolute inset-x-0 top-0 h-1/3 bg-gradient-to-b from-[#1b1c1d] to-transparent" />
+          <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#1b1c1d] to-transparent" />
         </div>
 
         <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -116,11 +123,11 @@ export const HeroSection = () => {
               className="relative hidden w-full sm:block lg:hidden"
             >
               <img
-                src="/home/s-class-2026-hero-right.png"
-                alt="Mercedes-Benz S-Class chauffeur car"
+                src="/home/fleet-2026-hero.webp"
+                alt="Quickoo chauffeur fleet: Mercedes-Benz E-Class, S-Class and V-Class"
                 className="h-56 w-full rounded-2xl object-cover object-center sm:h-72"
               />
-              <div className="pointer-events-none absolute inset-0 rounded-2xl bg-gradient-to-t from-black via-transparent to-transparent" />
+              <div className="pointer-events-none absolute inset-0 rounded-2xl bg-gradient-to-t from-[#1b1c1d]/70 via-transparent to-transparent" />
             </motion.div>
           </div>
         </div>
