@@ -57,9 +57,8 @@ const trainingPrograms = [
 
 const chauffeurStats = [
     { value: "100%", label: "Licensed & DBS-Checked" },
-    { value: "500+", label: "Elite Chauffeurs" },
+    { value: "100+", label: "Elite Chauffeurs" },
     { value: "24/7", label: "Availability" },
-    { value: "4.9/5", label: "Average Rating" },
 ];
 
 const ukRequirements = [

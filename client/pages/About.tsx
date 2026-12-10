@@ -32,7 +32,7 @@ const stagger = {
 };
 
 const stats = [
-  { number: "500+", label: "Chauffeurs & Fleet Partners" },
+  { number: "100+", label: "Chauffeurs & Fleet Partners" },
   { number: "50K+", label: "Premium Journeys" },
   { number: "24/7", label: "Concierge Support" },
   { number: "25", label: "Cities Across the UK" },

@@ -4,10 +4,7 @@ import { motion } from "framer-motion";
 import { SectionChip } from "./SectionChip";
 
 const STATS = [
-  { value: "500+", label: "Chauffeurs On Call" },
-  { value: "65", label: "Global Cities" },
-  { value: "1.2M", label: "Annual Miles" },
-  { value: "97%", label: "5★ Ratings" },
+  { value: "100+", label: "Chauffeurs On Call" },
 ];
 
 const TIMELINE = [
