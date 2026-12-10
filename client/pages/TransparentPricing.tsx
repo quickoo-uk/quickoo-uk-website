@@ -140,8 +140,8 @@ export default function TransparentPricingPage() {
                             <div className="absolute -inset-6 rounded-3xl bg-gradient-to-tr from-[#487307]/20 via-[#6aa80b]/10 to-transparent blur-3xl" />
                             <div className="relative rounded-3xl border border-white/60 bg-white/90 p-4 backdrop-blur-lg shadow-2xl overflow-hidden">
                                 <img
-                                    src="/images/why-choose/transparent-pricing-hero.jpg"
-                                    alt="Transparent Pricing - Fixed rates with no hidden fees"
+                                    src="/images/why-choose/transparent-pricing-s-class-london.webp"
+                                    alt="Black Mercedes-Benz S-Class chauffeur car parked by the Thames in London"
                                     className="w-full h-auto rounded-2xl object-cover"
                                     style={{ minHeight: '400px', maxHeight: '500px' }}
                                 />
