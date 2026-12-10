@@ -34,8 +34,8 @@ export const HeroSection = () => {
           <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#1b1c1d] to-transparent" />
         </div>
 
-        <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:mx-0 lg:max-w-none lg:pl-12 lg:pr-8 xl:pl-16 2xl:pl-24">
-          <div className="grid items-center gap-10 pt-14 pb-14 lg:grid-cols-2 lg:gap-12 lg:pt-12 lg:pb-14 max-sm:gap-5 max-sm:pt-10 max-sm:pb-4">
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:mx-0 lg:max-w-none lg:pl-6 lg:pr-8 xl:pl-8 2xl:pl-12">
+          <div className="grid items-center gap-10 pt-8 pb-10 lg:grid-cols-2 lg:gap-12 lg:pt-6 lg:pb-6 max-sm:gap-5 max-sm:pt-6 max-sm:pb-4">
             {/* Text content */}
             <div className="flex w-full flex-col items-center space-y-6 lg:space-y-5 text-center lg:items-start lg:text-left">
               <motion.div

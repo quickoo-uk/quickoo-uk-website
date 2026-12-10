@@ -1,4 +1,4 @@
-import { Headset, Map, Star } from "lucide-react";
+﻿import { Headset, Map, Star } from "lucide-react";
 import { motion } from "framer-motion";
 import { SectionChip } from "./SectionChip";
 import LogistifieBookingWidget from "./LogistifieBookingWidget";
@@ -26,7 +26,7 @@ export const BookingSection = () => {
   return (
     <section
       id="home-booking"
-      className="relative z-0 isolate w-full scroll-mt-24 overflow-hidden bg-gradient-to-b from-white via-[#f7faf3] to-white pb-8 pt-10 sm:pb-12 sm:pt-12 max-sm:pt-0"
+      className="relative z-0 isolate w-full scroll-mt-24 overflow-hidden bg-gradient-to-b from-white via-[#f7faf3] to-white pb-8 pt-8 sm:pb-12 sm:pt-8 max-sm:pt-0"
     >
       <div className="pointer-events-none absolute -left-20 top-10 h-64 w-64 rounded-full bg-[#a5c9ff]/20 blur-[140px]" />
       <div className="pointer-events-none absolute -right-20 bottom-10 h-72 w-72 rounded-full bg-gold/15 blur-[120px]" />
