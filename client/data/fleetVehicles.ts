@@ -173,7 +173,7 @@ export const FLEET_VEHICLES: FleetVehicle[] = [
     id: "mercedes-minibus",
     name: "Luxury Mercedes Minibus",
     classLabel: "Group Transfer",
-    image: "/cars_images/mercedes-minibus-2026.webp",
+    image: "/cars_images/luxury-minibus-2026.webp",
     passengers: 16,
     guests: "Up to 16 guests",
     luggage: "Dedicated luggage hold",
