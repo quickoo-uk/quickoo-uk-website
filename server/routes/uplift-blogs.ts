@@ -42,13 +42,37 @@ const sanitizeArticleHtml = (html: string | undefined) =>
     },
   });
 
-const cleanBlog = (blog: UpliftBlog): UpliftBlog => ({
+// Images from the blog CMS that Quickoo has replaced with its own photo.
+// Applied to every field (featured image, article body, structured data).
+const IMAGE_OVERRIDES: Record<string, string> = {
+  // corporate-travel-chauffeur-arrangement-guide: car door was missing
+  "https://uplift-ai-images.b-cdn.net/blog-pipeline-v2/4af62287-bd24-470b-a7f0-ff92cd1142eb/3ff66477-3021-44d7-b650-b3c324f05806.png":
+    "https://quickoo.co.uk/blog-images/corporate-travel-airport-s-class.webp",
+};
+
+const applyImageOverrides = (blog: UpliftBlog): UpliftBlog => {
+  let json = JSON.stringify(blog);
+  let changed = false;
+  for (const [from, to] of Object.entries(IMAGE_OVERRIDES)) {
+    if (json.includes(from)) {
+      json = json.split(from).join(to);
+      changed = true;
+    }
+  }
+  return changed ? (JSON.parse(json) as UpliftBlog) : blog;
+};
+
+const cleanBlog = (rawBlog: UpliftBlog): UpliftBlog => {
+  const blog = applyImageOverrides(rawBlog);
+  return {
   ...blog,
   content: sanitizeArticleHtml(blog.content),
   bodyContent: sanitizeArticleHtml(blog.bodyContent || blog.content),
-});
+  };
+};
 
-const cleanBlogSummary = (blog: UpliftBlog): UpliftBlog => {
+const cleanBlogSummary = (rawBlog: UpliftBlog): UpliftBlog => {
+  const blog = applyImageOverrides(rawBlog);
   const { content, bodyContent, structuredData, analytics, ...summary } = blog;
   const existingReadingTime = blog.customFields?.readingTime;
   const plainText = (bodyContent || content || "").replace(/<[^>]*>/g, " ");
