@@ -47,7 +47,7 @@ const sanitizeArticleHtml = (html: string | undefined) =>
 const IMAGE_OVERRIDES: Record<string, string> = {
   // corporate-travel-chauffeur-arrangement-guide: car door was missing
   "https://uplift-ai-images.b-cdn.net/blog-pipeline-v2/4af62287-bd24-470b-a7f0-ff92cd1142eb/3ff66477-3021-44d7-b650-b3c324f05806.png":
-    "https://quickoo.co.uk/blog-images/corporate-travel-airport-s-class.webp",
+    "https://www.quickoo.co.uk/blog-images/corporate-travel-airport-s-class.webp",
 };
 
 const applyImageOverrides = (blog: UpliftBlog): UpliftBlog => {
