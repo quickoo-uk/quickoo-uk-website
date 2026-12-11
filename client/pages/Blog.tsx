@@ -46,10 +46,10 @@ export default function BlogPage() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-[#f9fff9] via-white to-[#f4fbe9] text-slate-900">
       <Helmet>
-        <title>Luxury Travel Journal | Quickoo</title>
+        <title>Luxury Travel Blog | Quickoo</title>
         <meta
           name="description"
-          content="Expert travel advice, London guides and chauffeur insights from Quickoo's luxury travel journal."
+          content="Expert travel advice, London guides and chauffeur insights from Quickoo's luxury travel blog."
         />
       </Helmet>
 
@@ -58,7 +58,7 @@ export default function BlogPage() {
         <div className="absolute -left-24 top-10 h-80 w-80 rounded-full border border-white/10" />
         <div className="section-container relative z-10 py-20 sm:py-28 lg:py-32">
           <div className="max-w-3xl">
-            <SectionChip title="The Quickoo Journal" className="border-white/20 bg-white/95" />
+            <SectionChip title="The Quickoo Blog" className="border-white/20 bg-white/95" />
             <h1 className="mt-7 text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
               Refined journeys begin with the right insight.
             </h1>
@@ -98,7 +98,7 @@ export default function BlogPage() {
         ) : error ? (
           <div className="rounded-[32px] border border-red-100 bg-white p-10 text-center shadow-xl">
             <BookOpen className="mx-auto h-10 w-10 text-[#487307]" />
-            <h2 className="mt-4 text-2xl font-bold">The journal is taking a short pause</h2>
+            <h2 className="mt-4 text-2xl font-bold">The blog is taking a short pause</h2>
             <p className="mx-auto mt-3 max-w-xl text-slate-600">{error.message}</p>
             <button onClick={() => refetch()} className="luxury-button-gold mt-6">Try again</button>
           </div>
@@ -126,7 +126,7 @@ export default function BlogPage() {
                 <Link to={`/blog/${blog.slug}`} className="relative block h-56 overflow-hidden bg-[#152905]">
                   <img
                     src={blog.featuredImage || "/dark-hero-default.jpg"}
-                    alt={blog.featuredImage ? blog.title : "Quickoo luxury chauffeur journal"}
+                    alt={blog.featuredImage ? blog.title : "Quickoo luxury chauffeur blog"}
                     className="h-full w-full object-cover opacity-90 transition duration-500 group-hover:scale-105"
                     loading="lazy"
                   />

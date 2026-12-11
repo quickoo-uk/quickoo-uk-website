@@ -41,11 +41,11 @@ export default function BlogDetailPage() {
     return (
       <main className="flex min-h-[70vh] items-center bg-[#f9fff9] py-20">
         <div className="section-container text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.32em] text-[#487307]">Quickoo Journal</p>
+          <p className="text-xs font-bold uppercase tracking-[0.32em] text-[#487307]">Quickoo Blog</p>
           <h1 className="mt-4 text-4xl font-bold text-[#0a1a02]">This article isn’t available.</h1>
           <p className="mx-auto mt-4 max-w-xl text-slate-600">{error?.message || "The requested article could not be found."}</p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
-            <Link to="/blog" className="luxury-button-gold inline-flex items-center gap-2"><ArrowLeft className="h-4 w-4" />Back to journal</Link>
+            <Link to="/blog" className="luxury-button-gold inline-flex items-center gap-2"><ArrowLeft className="h-4 w-4" />Back to blog</Link>
             {error ? <button onClick={() => refetch()} className="rounded-lg border-2 border-[#487307] px-8 py-3 font-semibold text-[#355904]">Try again</button> : null}
           </div>
         </div>
@@ -74,7 +74,7 @@ export default function BlogDetailPage() {
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_85%_0%,rgba(212,255,89,0.22),transparent_34%)]" />
         <div className="section-container relative z-10 py-14 sm:py-20 lg:py-24">
           <Link to="/blog" className="inline-flex items-center gap-2 text-sm font-semibold text-[#d4ff59] transition hover:text-white">
-            <ArrowLeft className="h-4 w-4" /> Back to the journal
+            <ArrowLeft className="h-4 w-4" /> Back to the blog
           </Link>
           <div className="mt-10 max-w-4xl">
             {blog.categories?.length ? (

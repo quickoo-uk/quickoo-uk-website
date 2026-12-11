@@ -202,7 +202,7 @@ export const Navbar = () => {
                     : "text-[#2a1b4d] hover:text-gold",
                 )}
               >
-                Journal
+                Blog
               </Link>
               {/* <Link
                 to="/book-now"
@@ -444,7 +444,7 @@ export const Navbar = () => {
               onClick={handleNavClick}
               className="block px-5 py-3.5 text-white font-medium rounded-xl hover:bg-white/10 backdrop-blur-sm transition-all duration-300 border border-transparent hover:border-[#487307]/30"
             >
-              Journal
+              Blog
             </Link>
 
             <a
