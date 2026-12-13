@@ -9,6 +9,13 @@ import type {
 const UPLIFT_API_BASE_URL = "https://api.upliftai.co/api/public/v1";
 const CACHE_CONTROL = "public, s-maxage=300, stale-while-revalidate=600";
 
+// Articles hidden from the site (Quickoo does not currently offer wedding / vintage cars).
+// Keep in step with HIDDEN_BLOG_SLUGS in api/sitemap.ts and the redirects in vercel.json.
+export const HIDDEN_BLOG_SLUGS = new Set([
+  "london-wedding-car-hire-guide",
+  "vintage-wedding-car-planning-wedding-transport",
+]);
+
 const sanitizeArticleHtml = (html: string | undefined) =>
   sanitizeHtml(html ?? "", {
     allowedTags: [
@@ -145,7 +152,9 @@ export const listUpliftBlogs: RequestHandler = async (req, res) => {
       ...body,
       data: {
         ...body.data,
-        blogs: body.data.blogs.map(cleanBlogSummary),
+        blogs: body.data.blogs
+          .filter((blog) => !HIDDEN_BLOG_SLUGS.has(blog.slug))
+          .map(cleanBlogSummary),
       },
     });
   } catch (error) {
@@ -157,6 +166,10 @@ export const getUpliftBlog: RequestHandler = async (req, res) => {
   const slug = String(req.params.slug ?? "").trim();
   if (!slug || slug.length > 200) {
     res.status(400).json({ success: false, error: "A valid blog slug is required" });
+    return;
+  }
+  if (HIDDEN_BLOG_SLUGS.has(slug)) {
+    res.status(404).json({ success: false, error: "Blog article not found" });
     return;
   }
 

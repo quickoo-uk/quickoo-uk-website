@@ -7,6 +7,12 @@ import type { IncomingMessage, ServerResponse } from "node:http";
 const SITE_URL = "https://quickoo.co.uk";
 const UPLIFT_API_BASE_URL = "https://api.upliftai.co/api/public/v1";
 
+// Articles hidden from the site; keep in step with server/routes/uplift-blogs.ts.
+const HIDDEN_BLOG_SLUGS = new Set([
+  "london-wedding-car-hire-guide",
+  "vintage-wedding-car-planning-wedding-transport",
+]);
+
 const STATIC_PATHS = [
   "/",
   "/about",
@@ -79,7 +85,7 @@ async function fetchBlogEntries(): Promise<BlogEntry[]> {
     if (!body.success || !body.data?.blogs) break;
 
     for (const blog of body.data.blogs) {
-      if (blog.slug && (!blog.status || blog.status === "PUBLISH")) {
+      if (blog.slug && (!blog.status || blog.status === "PUBLISH") && !HIDDEN_BLOG_SLUGS.has(blog.slug)) {
         entries.push({ slug: blog.slug, updatedAt: blog.updatedAt });
       }
     }

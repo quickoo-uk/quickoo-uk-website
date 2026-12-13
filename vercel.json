@@ -20,7 +20,9 @@
     { "source": "/fleet/mercedes-minibus", "destination": "/fleet/business-vans", "statusCode": 301 },
     { "source": "/fleet/bentley-mulsanne", "destination": "/fleet/luxury-vip", "statusCode": 301 },
     { "source": "/fleet/rolls-royce-phantom", "destination": "/fleet/luxury-vip", "statusCode": 301 },
-    { "source": "/fleet/vintage-cars-weddings", "destination": "/fleet/luxury-vip", "statusCode": 301 }
+    { "source": "/fleet/vintage-cars-weddings", "destination": "/fleet/luxury-vip", "statusCode": 301 },
+    { "source": "/blog/london-wedding-car-hire-guide", "destination": "/blog", "statusCode": 301 },
+    { "source": "/blog/vintage-wedding-car-planning-wedding-transport", "destination": "/blog", "statusCode": 301 }
   ],
   "rewrites": [
     { "source": "/sitemap.xml", "destination": "/api/sitemap" },
