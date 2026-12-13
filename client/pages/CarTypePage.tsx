@@ -44,10 +44,6 @@ const CAR_TYPE_TAGLINES: Record<string, { title: string; highlight: string }> = 
     title: "Sustainable luxury,",
     highlight: "for a greener future.",
   },
-  "vintage-cars-weddings": {
-    title: "Timeless elegance,",
-    highlight: "for your special day.",
-  },
   "special-vehicles": {
     title: "Bespoke solutions,",
     highlight: "for unique requirements.",
@@ -87,7 +83,6 @@ export default function CarTypePage() {
       "Electric Class": "/fleet/Electric Cars.png",
       "Business Vans": "/fleet/Business Vans.png",
       "Premium SUVs": "/fleet/Premium SUVs.png",
-      "Vintage Cars for Weddings": "/fleet/Vintage Cars for Weddings.png",
       "Executive Cars": "/fleet/Executive Cars.png",
       "Luxury (VIP Class)": "/fleet/Luxury cars.png",
       "Special Vehicles (On Request)": "/fleet/Special Vehicles.png",
@@ -95,7 +90,6 @@ export default function CarTypePage() {
       "electric-cars": "/fleet/Electric Cars.png",
       "business-vans": "/fleet/Business Vans.png",
       "premium-suvs": "/fleet/Premium SUVs.png",
-      "vintage-cars-weddings": "/fleet/Vintage Cars for Weddings.png",
       "executive-cars": "/fleet/Executive Cars.png",
       "luxury-vip": "/fleet/Luxury cars.png",
       "special-vehicles": "/fleet/Special Vehicles.png",
@@ -500,9 +494,8 @@ export default function CarTypePage() {
                   Special Collection
                 </h2>
                 <p className="text-lg text-gray-600 mb-8 font-inter">
-                  Our vintage car collection for weddings features carefully selected classic vehicles
-                  that add timeless elegance to your special day. Contact us to discuss available
-                  options and make your wedding transportation truly memorable.
+                  Vehicles in this collection are arranged on request. Contact us to discuss available
+                  options for your journey.
                 </p>
                 <Link
                   to="/contact"

@@ -70,12 +70,6 @@ export const FLEET_TYPES: CarType[] = [
       { name: "EQV" },
     ],
   },
-  {
-    id: "vintage-cars-weddings",
-    name: "Vintage Cars for Weddings",
-    description: "Classic and timeless vintage vehicles perfect for making your wedding day unforgettable.",
-    cars: [],
-  },
 ];
 
 export const getCarTypeById = (id: string): CarType | undefined => {

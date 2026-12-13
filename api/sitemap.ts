@@ -33,7 +33,6 @@ const STATIC_PATHS = [
   "/fleet/business-vans",
   "/fleet/special-vehicles",
   "/fleet/electric-cars",
-  "/fleet/vintage-cars-weddings",
   "/services/city-tours/london-eye",
   "/services/city-tours/tower-of-london",
   "/services/city-tours/buckingham-palace",

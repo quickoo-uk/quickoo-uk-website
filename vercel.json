@@ -19,7 +19,8 @@
     { "source": "/fleet/mercedes-sprinter", "destination": "/fleet/business-vans", "statusCode": 301 },
     { "source": "/fleet/mercedes-minibus", "destination": "/fleet/business-vans", "statusCode": 301 },
     { "source": "/fleet/bentley-mulsanne", "destination": "/fleet/luxury-vip", "statusCode": 301 },
-    { "source": "/fleet/rolls-royce-phantom", "destination": "/fleet/luxury-vip", "statusCode": 301 }
+    { "source": "/fleet/rolls-royce-phantom", "destination": "/fleet/luxury-vip", "statusCode": 301 },
+    { "source": "/fleet/vintage-cars-weddings", "destination": "/fleet/luxury-vip", "statusCode": 301 }
   ],
   "rewrites": [
     { "source": "/sitemap.xml", "destination": "/api/sitemap" },
@@ -30,7 +31,7 @@
     { "source": "/why-choose/(safety-first|transparent-pricing|luxury-fleet|elite-chauffeurs)", "destination": "/index.html" },
     { "source": "/services/(airport-transfers|corporate-travel|special-events|city-tours|private-jet-chauffeur|london-cruise-transfer)", "destination": "/index.html" },
     { "source": "/services/city-tours/(london-eye|tower-of-london|buckingham-palace|big-ben|british-museum|tower-bridge|westminster-abbey|st-pauls-cathedral|trafalgar-square|hyde-park)", "destination": "/index.html" },
-    { "source": "/fleet/(executive-cars|luxury-vip|premium-suvs|business-vans|special-vehicles|electric-cars|vintage-cars-weddings)", "destination": "/index.html" },
+    { "source": "/fleet/(executive-cars|luxury-vip|premium-suvs|business-vans|special-vehicles|electric-cars)", "destination": "/index.html" },
     { "source": "/booking/(select-car|customer-info|checkout|payment|success)", "destination": "/index.html" },
     { "source": "/lp/chauffeur", "destination": "/index.html" },
     { "source": "/lp/chauffeur/thank-you", "destination": "/index.html" },
