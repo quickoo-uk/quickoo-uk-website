@@ -25,6 +25,10 @@ import {
   type FleetVehicle,
 } from "@/data/fleetVehicles";
 
+// Hidden from the website fleet cards (data kept in fleetVehicles.ts for easy restore)
+const HIDDEN_VEHICLE_IDS = new Set(["mercedes-minibus", "rolls-royce-phantom"]);
+const VISIBLE_VEHICLES = FLEET_VEHICLES.filter((v) => !HIDDEN_VEHICLE_IDS.has(v.id));
+
 const AMENITY_ICONS: Record<FleetAmenityId, LucideIcon> = {
   wifi: Wifi,
   gps: MapPin,
@@ -116,15 +120,13 @@ export const FleetVehicleGrid = ({
         viewport={{ once: true, amount: 0.08 }}
         className="grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6 xl:grid-cols-6"
       >
-        {FLEET_VEHICLES.map((vehicle, index) => (
+        {VISIBLE_VEHICLES.map((vehicle) => (
           <motion.article
             key={vehicle.id}
             variants={cardItem}
             className={cn(
               "flex flex-col rounded-2xl border border-slate-200/80 bg-white p-5 shadow-[0_8px_28px_rgba(15,23,42,0.05)] transition-shadow duration-300 hover:shadow-[0_18px_40px_rgba(15,23,42,0.08)] sm:p-6",
               "sm:col-span-1 xl:col-span-2",
-              index === 6 && "xl:col-start-2",
-              index === 7 && "xl:col-start-4",
             )}
           >
             <h3 className="font-montserrat text-lg font-semibold tracking-tight text-dark sm:text-xl">

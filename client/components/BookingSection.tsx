@@ -43,9 +43,6 @@ export const BookingSection = () => {
           <h2 className="font-montserrat text-3xl font-semibold text-dark sm:text-4xl md:text-5xl">
             Book Your <span className="text-[#487307]">Chauffeur Today</span>
           </h2>
-          <p className="mx-auto max-w-2xl font-inter text-base leading-relaxed text-gray-600 sm:text-lg">
-            Choose your journey and receive an instant quote, with every detail tailored to your preferences.
-          </p>
         </motion.div>
 
         <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-16">
@@ -90,6 +87,11 @@ export const BookingSection = () => {
           </div>
         </motion.div>
         </div>
+
+        <p className="mx-auto mt-10 max-w-4xl text-center font-montserrat text-lg font-semibold leading-relaxed text-dark sm:mt-12 sm:text-xl md:text-2xl">
+          Choose your journey and receive an instant quote,{" "}
+          <span className="text-[#487307]">with every detail tailored to your preferences.</span>
+        </p>
       </div>
     </section>
   );
