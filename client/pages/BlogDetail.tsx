@@ -56,7 +56,10 @@ export default function BlogDetailPage() {
   const readingTime = typeof blog.customFields?.readingTime === "string"
     ? blog.customFields.readingTime
     : undefined;
-  const canonicalUrl = blog.meta?.ogUrl || `${window.location.origin}/blog/${blog.slug}`;
+  // Always the www address (the site redirects quickoo.co.uk to www).
+  // No window access here: this page is also pre-rendered at build time.
+  const canonicalUrl = `https://www.quickoo.co.uk/blog/${blog.slug}`;
+  const structuredData = Array.isArray(blog.structuredData) ? blog.structuredData : [];
 
   return (
     <article className="min-h-screen bg-gradient-to-b from-[#f9fff9] via-white to-white text-slate-900">
@@ -68,6 +71,12 @@ export default function BlogDetailPage() {
         <meta property="og:description" content={blog.meta?.ogDescription || blog.excerpt || ""} />
         <meta property="og:type" content={blog.meta?.ogType || "article"} />
         {blog.featuredImage ? <meta property="og:image" content={blog.featuredImage} /> : null}
+        <meta property="og:url" content={canonicalUrl} />
+        {structuredData.map((item, index) => (
+          <script key={index} type="application/ld+json">
+            {JSON.stringify(item).replace(/</g, "\\u003c")}
+          </script>
+        ))}
       </Helmet>
 
       <header className="relative overflow-hidden border-b border-[#dcebc9] bg-gradient-to-br from-[#0a1a02] via-[#1a2e03] to-[#355904] text-white">

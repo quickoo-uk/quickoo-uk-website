@@ -12,6 +12,204 @@
   },
   "redirects": [
     {
+      "source": "/airport-chauffeur-service",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/blog/airport-chauffeur-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/airport-executive-car-london",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/blog/airport-executive-car-london",
+      "statusCode": 301
+    },
+    {
+      "source": "/chauffeur-city-tours-in-london",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/blog/chauffeur-city-tours-in-london",
+      "statusCode": 301
+    },
+    {
+      "source": "/chauffeur-service-london-airport-transfers",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/blog/chauffeur-service-london-airport-transfers",
+      "statusCode": 301
+    },
+    {
+      "source": "/cost-of-airport-transfers-london",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/blog/cost-of-airport-transfers-london",
+      "statusCode": 301
+    },
+    {
+      "source": "/cost-of-corporate-travel-services",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/blog/cost-of-corporate-travel-services",
+      "statusCode": 301
+    },
+    {
+      "source": "/heathrow-airport-transfer-statistics",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/blog/heathrow-airport-transfer-statistics",
+      "statusCode": 301
+    },
+    {
+      "source": "/heathrow-airport-transfer",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/blog/heathrow-airport-transfer",
+      "statusCode": 301
+    },
+    {
+      "source": "/heathrow-chauffeur-service",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/blog/heathrow-chauffeur-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/hourly-chauffeur-hire-london",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/blog/hourly-chauffeur-hire-london",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-to-choose-a-chauffeur-service-in-london",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/blog/how-to-choose-a-chauffeur-service-in-london",
+      "statusCode": 301
+    },
+    {
+      "source": "/luxury-airport-transfer-london",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/blog/luxury-airport-transfer-london",
+      "statusCode": 301
+    },
+    {
+      "source": "/luxury-chauffeur-services-london",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/blog/luxury-chauffeur-services-london",
+      "statusCode": 301
+    },
+    {
+      "source": "/premium-car-hire-for-events",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/services/special-events",
+      "statusCode": 301
+    },
+    {
+      "source": "/private-jet-chauffeur-service-london",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/blog/private-jet-chauffeur-service-london",
+      "statusCode": 301
+    },
+    {
+      "source": "/private-jet-transfer-services-london",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/blog/private-jet-transfer-services-london",
+      "statusCode": 301
+    },
+    {
+      "source": "/tech-tips-for-business-travellers",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/blog/tech-tips-for-business-travellers",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "news.quickoo.co.uk"
+        }
+      ],
+      "destination": "https://www.quickoo.co.uk/blog",
+      "statusCode": 301
+    },
+    {
       "source": "/pricing",
       "destination": "/get-quotes",
       "statusCode": 301

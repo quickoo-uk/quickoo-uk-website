@@ -6,7 +6,7 @@ import { SectionChip } from "@/components/SectionChip";
 import { getBlogs } from "@/lib/upliftBlogsApi";
 import type { UpliftBlog } from "@shared/uplift";
 
-const PAGE_SIZE = 9;
+export const PAGE_SIZE = 9;
 
 const formatDate = (date?: string) => {
   if (!date) return "Recently published";

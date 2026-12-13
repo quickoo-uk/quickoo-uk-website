@@ -1,4 +1,5 @@
 import type { IncomingMessage, ServerResponse } from "node:http";
+import { BLOG_POSTS } from "../shared/blog-posts.js";
 
 // Served at /sitemap.xml (see the rewrite in vercel.json).
 // Lists the site's public pages plus every published blog article from UpliftAI.
@@ -113,6 +114,15 @@ export default async function handler(_req: IncomingMessage, res: ServerResponse
     // A blog outage must not take the sitemap down: serve the static pages.
     console.error("Sitemap: failed to load blog articles", error);
   }
+
+  // Articles saved in the site come first; UpliftAI adds any newer ones while
+  // its token is still configured.
+  const saved: BlogEntry[] = BLOG_POSTS.filter((blog) => !HIDDEN_BLOG_SLUGS.has(blog.slug)).map((blog) => ({
+    slug: blog.slug,
+    updatedAt: blog.updatedAt || blog.publishDate,
+  }));
+  const savedSlugs = new Set(saved.map((blog) => blog.slug));
+  blogs = [...saved, ...blogs.filter((blog) => !savedSlugs.has(blog.slug))];
 
   const urls = [
     ...STATIC_PATHS.map((path) => urlEntry(path)),

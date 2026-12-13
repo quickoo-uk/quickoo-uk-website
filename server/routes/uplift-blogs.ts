@@ -5,6 +5,7 @@ import type {
   UpliftBlogDetailResponse,
   UpliftBlogListResponse,
 } from "@shared/uplift";
+import { BLOG_POSTS } from "../../shared/blog-posts.js";
 
 const UPLIFT_API_BASE_URL = "https://api.upliftai.co/api/public/v1";
 const CACHE_CONTROL = "public, s-maxage=300, stale-while-revalidate=600";
@@ -124,6 +125,56 @@ const sendIntegrationError = (res: Parameters<RequestHandler>[1], error: unknown
   res.status(503).json({ success: false, error: message });
 };
 
+// Articles saved in the site (shared/blog-posts.ts) are the main source, so the
+// blog keeps working after the UpliftAI subscription ends. While an UpliftAI
+// token is still configured, any newer article published there is merged in.
+const localBlogs = (): UpliftBlog[] =>
+  BLOG_POSTS.filter((blog) => !HIDDEN_BLOG_SLUGS.has(blog.slug));
+
+const blogDate = (blog: UpliftBlog) => String(blog.publishDate || blog.createdAt || "");
+
+async function fetchUpliftOnlyBlogs(): Promise<UpliftBlog[]> {
+  if (!getToken()) return [];
+  try {
+    const { status, body } = await requestUplift<UpliftBlogListResponse | { success: false }>(
+      "/blogs?page=1&limit=100",
+    );
+    if (status !== 200 || !body.success) return [];
+    const known = new Set(BLOG_POSTS.map((blog) => blog.slug));
+    return body.data.blogs.filter(
+      (blog) => !known.has(blog.slug) && !HIDDEN_BLOG_SLUGS.has(blog.slug),
+    );
+  } catch (error) {
+    console.error("UpliftAI blog list failed; serving saved articles only", error);
+    return [];
+  }
+}
+
+// Response bodies built from the saved articles only; also used by the
+// build-time pre-render (client/entry-server.tsx).
+export const buildBlogListResponse = (
+  page: number,
+  limit: number,
+  extra: UpliftBlog[] = [],
+): UpliftBlogListResponse => {
+  const all = [...localBlogs(), ...extra].sort((a, b) => blogDate(b).localeCompare(blogDate(a)));
+  const total = all.length;
+  return {
+    success: true,
+    data: {
+      blogs: all.slice((page - 1) * limit, page * limit).map(cleanBlogSummary),
+      pagination: { page, limit, total, totalPages: Math.max(1, Math.ceil(total / limit)) },
+    },
+  };
+};
+
+export const buildSavedBlogResponse = (slug: string): UpliftBlogDetailResponse | null => {
+  const saved = localBlogs().find((blog) => blog.slug === slug);
+  return saved ? { success: true, data: { blog: cleanBlog(saved) } } : null;
+};
+
+export const savedBlogSlugs = () => localBlogs().map((blog) => blog.slug);
+
 export const listUpliftBlogs: RequestHandler = async (req, res) => {
   const requestedPage = Number.parseInt(String(req.query.page ?? "1"), 10);
   const requestedLimit = Number.parseInt(String(req.query.limit ?? "9"), 10);
@@ -132,34 +183,9 @@ export const listUpliftBlogs: RequestHandler = async (req, res) => {
     ? Math.min(100, Math.max(1, requestedLimit))
     : 9;
 
-  try {
-    const { status, body } = await requestUplift<UpliftBlogListResponse | { success: false; error?: string }>(
-      `/blogs?page=${page}&limit=${limit}`,
-    );
-
-    if (status !== 200 || !body.success) {
-      res.status(status >= 400 && status < 500 ? status : 502).json({
-        success: false,
-        error: status === 401 || status === 403
-          ? "Blog integration authorization failed"
-          : "Unable to load blog articles",
-      });
-      return;
-    }
-
-    res.setHeader("Cache-Control", CACHE_CONTROL);
-    res.json({
-      ...body,
-      data: {
-        ...body.data,
-        blogs: body.data.blogs
-          .filter((blog) => !HIDDEN_BLOG_SLUGS.has(blog.slug))
-          .map(cleanBlogSummary),
-      },
-    });
-  } catch (error) {
-    sendIntegrationError(res, error);
-  }
+  const body = buildBlogListResponse(page, limit, await fetchUpliftOnlyBlogs());
+  res.setHeader("Cache-Control", CACHE_CONTROL);
+  res.json(body);
 };
 
 export const getUpliftBlog: RequestHandler = async (req, res) => {
@@ -170,6 +196,13 @@ export const getUpliftBlog: RequestHandler = async (req, res) => {
   }
   if (HIDDEN_BLOG_SLUGS.has(slug)) {
     res.status(404).json({ success: false, error: "Blog article not found" });
+    return;
+  }
+
+  const saved = buildSavedBlogResponse(slug);
+  if (saved) {
+    res.setHeader("Cache-Control", CACHE_CONTROL);
+    res.json(saved);
     return;
   }
 
@@ -192,6 +225,11 @@ export const getUpliftBlog: RequestHandler = async (req, res) => {
       data: { blog: cleanBlog(body.data.blog) },
     });
   } catch (error) {
+    const message = error instanceof Error ? error.message : "";
+    if (message.includes("not configured")) {
+      res.status(404).json({ success: false, error: "Blog article not found" });
+      return;
+    }
     sendIntegrationError(res, error);
   }
 };

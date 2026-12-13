@@ -99,9 +99,12 @@ const Router = ({ location, children }: { location?: string; children: React.Rea
     <StaticRouter location={location}>{children}</StaticRouter>
   );
 
-export default function App({ location }: { location?: string } = {}) {
+export default function App({
+  location,
+  client = queryClient,
+}: { location?: string; client?: QueryClient } = {}) {
   return (
-  <QueryClientProvider client={queryClient}>
+  <QueryClientProvider client={client}>
     <TooltipProvider>
       <BookingProvider>
         <Toaster />

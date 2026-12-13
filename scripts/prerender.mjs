@@ -27,7 +27,9 @@ const template = readFileSync(join(DIST, "index.html"), "utf8");
 // pages) are rewritten to this untouched SPA shell in vercel.json, because
 // index.html itself becomes the pre-rendered homepage below.
 writeFileSync(join(DIST, "app-shell.html"), template);
-const { render } = await import(pathToFileURL("dist/ssr/entry-server.js").href);
+const { render, blogRoutes } = await import(pathToFileURL("dist/ssr/entry-server.js").href);
+// Blog articles saved in shared/blog-posts.ts are pre-rendered too.
+routes.push(...blogRoutes());
 
 // Tags the page sets itself (via react-helmet) are removed from the shell so
 // each page has exactly one title, description, canonical and og:url.
