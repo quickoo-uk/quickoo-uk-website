@@ -4,7 +4,7 @@ import type { IncomingMessage, ServerResponse } from "node:http";
 // Lists the site's public pages plus every published blog article from UpliftAI.
 // Keep STATIC_PATHS in step with the routes in client/App.tsx and vercel.json.
 
-const SITE_URL = "https://quickoo.co.uk";
+const SITE_URL = "https://www.quickoo.co.uk";
 const UPLIFT_API_BASE_URL = "https://api.upliftai.co/api/public/v1";
 
 // Articles hidden from the site; keep in step with server/routes/uplift-blogs.ts.

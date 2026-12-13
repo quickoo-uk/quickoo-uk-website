@@ -6,7 +6,7 @@ import { getCarTypeById } from "@shared/fleet";
 // Per-page <title>, meta description and canonical URL.
 // A page can still override these with its own <Helmet> (the deepest one wins).
 
-const SITE_URL = "https://quickoo.co.uk";
+const SITE_URL = "https://www.quickoo.co.uk";
 
 type Seo = { title: string; description: string };
 

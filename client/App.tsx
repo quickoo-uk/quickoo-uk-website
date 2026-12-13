@@ -6,6 +6,7 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { StaticRouter } from "react-router-dom/server";
 import { Navigate } from "react-router-dom";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
@@ -89,14 +90,23 @@ const AdminGuard = ({ children }: { children: React.ReactNode }) => {
   return <>{children}</>;
 };
 
-export default function App() {
+// `location` is set only when pre-rendering a page at build time
+// (client/entry-server.tsx); in the browser the app uses BrowserRouter.
+const Router = ({ location, children }: { location?: string; children: React.ReactNode }) =>
+  location === undefined ? (
+    <BrowserRouter>{children}</BrowserRouter>
+  ) : (
+    <StaticRouter location={location}>{children}</StaticRouter>
+  );
+
+export default function App({ location }: { location?: string } = {}) {
   return (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
       <BookingProvider>
         <Toaster />
         <Sonner />
-        <BrowserRouter>
+        <Router location={location}>
           <ScrollManager />
           <ChristmasFall />
           <Routes>
@@ -361,7 +371,7 @@ export default function App() {
               }
             />
           </Routes>
-        </BrowserRouter>
+        </Router>
       </BookingProvider>
     </TooltipProvider>
   </QueryClientProvider>

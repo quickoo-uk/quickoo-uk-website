@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://quickoo.co.uk/sitemap.xml
+Sitemap: https://www.quickoo.co.uk/sitemap.xml
