@@ -50,6 +50,8 @@ import GoogleAdsLanding from "./pages/landing/GoogleAdsLanding";
 import GoogleAdsThankYou from "./pages/landing/GoogleAdsThankYou";
 import BlogPage from "./pages/Blog";
 import BlogDetailPage from "./pages/BlogDetail";
+import SeoLandingPage from "./pages/SeoLandingPage";
+import { SEO_LANDING_PAGES } from "./data/seoLandingPages";
 
 const queryClient = new QueryClient();
 
@@ -121,6 +123,17 @@ export default function App({
                 </Layout>
               }
             />
+            {SEO_LANDING_PAGES.map((page) => (
+              <Route
+                key={page.path}
+                path={page.path}
+                element={
+                  <Layout>
+                    <SeoLandingPage />
+                  </Layout>
+                }
+              />
+            ))}
             <Route
               path="/services/:id"
               element={

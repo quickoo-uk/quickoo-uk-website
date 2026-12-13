@@ -16,6 +16,10 @@ const HIDDEN_BLOG_SLUGS = new Set([
 
 const STATIC_PATHS = [
   "/",
+  "/heathrow-chauffeur-service",
+  "/airport-chauffeur-service-london",
+  "/hourly-chauffeur-hire-london",
+  "/executive-car-service-london",
   "/about",
   "/contact",
   "/get-quotes",

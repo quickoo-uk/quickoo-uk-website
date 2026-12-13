@@ -33,6 +33,15 @@ const SERVICES = [
   "London Cruise Transfer",
 ];
 
+// Keyword landing pages (client/data/seoLandingPages.ts), linked from every
+// page so search engines find and rank them.
+const POPULAR_PAGES = [
+  { label: "Heathrow Chauffeur Service", href: "/heathrow-chauffeur-service" },
+  { label: "Airport Chauffeur London", href: "/airport-chauffeur-service-london" },
+  { label: "Hourly Chauffeur Hire", href: "/hourly-chauffeur-hire-london" },
+  { label: "Executive Car Service", href: "/executive-car-service-london" },
+];
+
 const PAGES = [
   // { label: "About", href: "/about" },
   { label: "Blog", href: "/blog" },
@@ -163,6 +172,13 @@ export const Footer = () => {
                     className="transition hover:text-white"
                   >
                     {service}
+                  </Link>
+                </li>
+              ))}
+              {POPULAR_PAGES.map((page) => (
+                <li key={page.href}>
+                  <Link to={page.href} className="transition hover:text-white">
+                    {page.label}
                   </Link>
                 </li>
               ))}

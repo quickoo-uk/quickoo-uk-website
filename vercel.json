@@ -312,6 +312,10 @@
       "destination": "/app-shell.html"
     },
     {
+      "source": "/(heathrow-chauffeur-service|airport-chauffeur-service-london|hourly-chauffeur-hire-london|executive-car-service-london)",
+      "destination": "/app-shell.html"
+    },
+    {
       "source": "/lp/chauffeur",
       "destination": "/app-shell.html"
     },
