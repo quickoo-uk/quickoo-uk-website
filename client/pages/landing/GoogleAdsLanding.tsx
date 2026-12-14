@@ -124,7 +124,7 @@ const SERVICES = [
     icon: Luggage,
     title: "Events & special occasions",
     description:
-      "Weddings, cruise transfers, private jet transfers and nights out — arranged end to end by our concierge team.",
+      "Cruise transfers, private jet transfers, corporate events and nights out — arranged end to end by our concierge team.",
   },
 ];
 
