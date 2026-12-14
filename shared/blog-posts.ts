@@ -7,6 +7,230 @@ import type { UpliftBlog } from "./uplift.js";
 
 export const BLOG_POSTS: UpliftBlog[] = [
  {
+  "id": "26fdee62-ca42-4136-98a8-cf8ee43a537c",
+  "title": "Christmas and New Year Heathrow Transfers: How to Plan Your Holiday Journey",
+  "slug": "christmas-new-year-heathrow-transfers",
+  "excerpt": "Flying through Heathrow over Christmas or New Year? How to plan your airport transfer around holiday timetables, busy dates, luggage and road closures.",
+  "content": "<p>Christmas and New Year are some of the busiest weeks of the year at Heathrow. Families fly home, visitors arrive for the holidays and public transport runs to special timetables. If you are flying in or out between mid-December and early January, a little planning makes the journey far calmer.</p>\n<h2>Why holiday airport journeys need more planning</h2>\n<p>Three things change over the festive period: more people travel, roads around the airport get busier, and train and Tube services run reduced or holiday timetables. On Christmas Day most TfL services, including the Tube and the Elizabeth line, do not normally run, and Boxing Day services are limited. Heathrow Express also runs a holiday timetable. Always check <a href=\"https://tfl.gov.uk/\" rel=\"noopener noreferrer\" target=\"_blank\">TfL</a> and the rail operator's website for the exact dates before you travel.</p>\n<p>A pre-booked chauffeur does not depend on those timetables. The car is booked for your flight time, your address and your luggage, whatever the date.</p>\n<h2>Book early, especially for 24 to 26 December and 31 December</h2>\n<p>Demand for cars is highest around Christmas Eve, Christmas Day, Boxing Day and New Year's Eve. Quickoo runs 24 hours a day, 7 days a week, but the number of chauffeurs on those dates is limited, so booking as early as possible gives you the best chance of the vehicle and time you want.</p>\n<p>When you book, have these details ready:</p>\n<ul>\n<li><strong>Flight number and date</strong>, so we can track your flight and adjust if it lands early or late</li>\n<li><strong>Terminal</strong>, if you already know it</li>\n<li><strong>Number of passengers and bags</strong>, including presents, ski bags, pushchairs or extra cases</li>\n<li><strong>Child seat requests</strong>, so the right seat can be arranged in advance</li>\n<li><strong>Full pickup or drop-off address</strong>, including any access instructions</li>\n</ul>\n<h2>Choose the right car for festive luggage</h2>\n<p>Holiday trips usually mean more luggage than a normal business trip. A Mercedes E-Class suits one or two passengers with standard cases. A Mercedes S-Class gives more comfort and space in the rear for a longer or more special journey. If you are travelling as a larger family group, tell us the number of people and bags when you ask for a quote so we can suggest the right vehicle.</p>\n<h2>Meet and greet at Heathrow arrivals</h2>\n<p>Arrivals halls are crowded during the holidays. With meet and greet, your chauffeur waits in the arrivals hall with a name board, helps with your bags and walks you to the car. Because the flight is tracked, the pickup time moves with your actual landing time. Read our <a href=\"https://www.quickoo.co.uk/blog/meet-and-greet-checklist-airport-chauffeur-pickups\">meet and greet checklist</a> for what to expect.</p>\n<h2>New Year's Eve in London: plan around road closures</h2>\n<p>On New Year's Eve, roads near the River Thames in central London are closed for the fireworks, and the area becomes very busy late at night. If you are travelling to or from Heathrow that evening, or need a car after midnight, agree a pickup point outside the closure area in advance. Your chauffeur can suggest a practical meeting point when you book.</p>\n<h2>Prices</h2>\n<p>Quickoo prices are fixed and confirmed when you book:</p>\n<div><table><thead><tr><th>Journey</th><th>Price</th></tr></thead><tbody>\n<tr><td>Heathrow to or from Central London, Mercedes E-Class</td><td>From £89.50 plus VAT</td></tr>\n<tr><td>Heathrow to or from Central London, Mercedes S-Class</td><td>From £149.50 plus VAT</td></tr>\n<tr><td>Hourly hire, Mercedes E-Class</td><td>£49 per hour plus VAT, 3 hour minimum</td></tr>\n<tr><td>Hourly hire, Mercedes S-Class</td><td>£65 per hour plus VAT, 3 hour minimum</td></tr>\n</tbody></table></div>\n<p>Your quote shows the full price for your route before you confirm.</p>\n<h2>Quick holiday travel checklist</h2>\n<ul>\n<li>Check your terminal and flight time the day before you fly</li>\n<li>Allow extra time to reach Heathrow for departures over the holidays</li>\n<li>Keep your chauffeur's contact number and booking reference on your phone</li>\n<li>Tell us about any change to your flight as soon as you know</li>\n<li>For New Year's Eve, agree a pickup point away from central road closures</li>\n</ul>\n<h2>Book your Christmas or New Year transfer</h2>\n<p>Quickoo is based at 450 Bath Road, a few minutes from Heathrow, with Mercedes E-Class and S-Class cars and TfL-licensed, DBS-checked chauffeurs. See our <a href=\"https://www.quickoo.co.uk/heathrow-chauffeur-service\">Heathrow chauffeur service</a>, book online, or call 020 3576 1617 to reserve your holiday transfer.</p>\n",
+  "bodyContent": "<p>Christmas and New Year are some of the busiest weeks of the year at Heathrow. Families fly home, visitors arrive for the holidays and public transport runs to special timetables. If you are flying in or out between mid-December and early January, a little planning makes the journey far calmer.</p>\n<h2>Why holiday airport journeys need more planning</h2>\n<p>Three things change over the festive period: more people travel, roads around the airport get busier, and train and Tube services run reduced or holiday timetables. On Christmas Day most TfL services, including the Tube and the Elizabeth line, do not normally run, and Boxing Day services are limited. Heathrow Express also runs a holiday timetable. Always check <a href=\"https://tfl.gov.uk/\" rel=\"noopener noreferrer\" target=\"_blank\">TfL</a> and the rail operator's website for the exact dates before you travel.</p>\n<p>A pre-booked chauffeur does not depend on those timetables. The car is booked for your flight time, your address and your luggage, whatever the date.</p>\n<h2>Book early, especially for 24 to 26 December and 31 December</h2>\n<p>Demand for cars is highest around Christmas Eve, Christmas Day, Boxing Day and New Year's Eve. Quickoo runs 24 hours a day, 7 days a week, but the number of chauffeurs on those dates is limited, so booking as early as possible gives you the best chance of the vehicle and time you want.</p>\n<p>When you book, have these details ready:</p>\n<ul>\n<li><strong>Flight number and date</strong>, so we can track your flight and adjust if it lands early or late</li>\n<li><strong>Terminal</strong>, if you already know it</li>\n<li><strong>Number of passengers and bags</strong>, including presents, ski bags, pushchairs or extra cases</li>\n<li><strong>Child seat requests</strong>, so the right seat can be arranged in advance</li>\n<li><strong>Full pickup or drop-off address</strong>, including any access instructions</li>\n</ul>\n<h2>Choose the right car for festive luggage</h2>\n<p>Holiday trips usually mean more luggage than a normal business trip. A Mercedes E-Class suits one or two passengers with standard cases. A Mercedes S-Class gives more comfort and space in the rear for a longer or more special journey. If you are travelling as a larger family group, tell us the number of people and bags when you ask for a quote so we can suggest the right vehicle.</p>\n<h2>Meet and greet at Heathrow arrivals</h2>\n<p>Arrivals halls are crowded during the holidays. With meet and greet, your chauffeur waits in the arrivals hall with a name board, helps with your bags and walks you to the car. Because the flight is tracked, the pickup time moves with your actual landing time. Read our <a href=\"https://www.quickoo.co.uk/blog/meet-and-greet-checklist-airport-chauffeur-pickups\">meet and greet checklist</a> for what to expect.</p>\n<h2>New Year's Eve in London: plan around road closures</h2>\n<p>On New Year's Eve, roads near the River Thames in central London are closed for the fireworks, and the area becomes very busy late at night. If you are travelling to or from Heathrow that evening, or need a car after midnight, agree a pickup point outside the closure area in advance. Your chauffeur can suggest a practical meeting point when you book.</p>\n<h2>Prices</h2>\n<p>Quickoo prices are fixed and confirmed when you book:</p>\n<div><table><thead><tr><th>Journey</th><th>Price</th></tr></thead><tbody>\n<tr><td>Heathrow to or from Central London, Mercedes E-Class</td><td>From £89.50 plus VAT</td></tr>\n<tr><td>Heathrow to or from Central London, Mercedes S-Class</td><td>From £149.50 plus VAT</td></tr>\n<tr><td>Hourly hire, Mercedes E-Class</td><td>£49 per hour plus VAT, 3 hour minimum</td></tr>\n<tr><td>Hourly hire, Mercedes S-Class</td><td>£65 per hour plus VAT, 3 hour minimum</td></tr>\n</tbody></table></div>\n<p>Your quote shows the full price for your route before you confirm.</p>\n<h2>Quick holiday travel checklist</h2>\n<ul>\n<li>Check your terminal and flight time the day before you fly</li>\n<li>Allow extra time to reach Heathrow for departures over the holidays</li>\n<li>Keep your chauffeur's contact number and booking reference on your phone</li>\n<li>Tell us about any change to your flight as soon as you know</li>\n<li>For New Year's Eve, agree a pickup point away from central road closures</li>\n</ul>\n<h2>Book your Christmas or New Year transfer</h2>\n<p>Quickoo is based at 450 Bath Road, a few minutes from Heathrow, with Mercedes E-Class and S-Class cars and TfL-licensed, DBS-checked chauffeurs. See our <a href=\"https://www.quickoo.co.uk/heathrow-chauffeur-service\">Heathrow chauffeur service</a>, book online, or call 020 3576 1617 to reserve your holiday transfer.</p>\n",
+  "structuredData": [
+   {
+    "@id": "https://www.quickoo.co.uk/blog/christmas-new-year-heathrow-transfers#blogposting",
+    "url": "https://www.quickoo.co.uk/blog/christmas-new-year-heathrow-transfers",
+    "@type": "BlogPosting",
+    "image": [
+     "https://www.quickoo.co.uk/home/hero-premium-travel-2.jpg"
+    ],
+    "author": {
+     "name": "Quickoo",
+     "@type": "Person",
+     "worksFor": {
+      "url": "https://www.quickoo.co.uk/",
+      "name": "Quickoo",
+      "@type": "Organization"
+     }
+    },
+    "@context": "https://schema.org",
+    "headline": "Christmas and New Year Heathrow Transfers: How to Plan Your Holiday Journey",
+    "keywords": "christmas heathrow transfer, new year airport transfer london, heathrow chauffeur",
+    "publisher": {
+     "url": "https://www.quickoo.co.uk/",
+     "name": "Quickoo",
+     "@type": "Organization"
+    },
+    "inLanguage": "en-GB",
+    "description": "Flying through Heathrow over Christmas or New Year? How to plan your airport transfer around holiday timetables, busy dates, luggage and road closures.",
+    "dateModified": "2026-12-14T02:12:36.189Z",
+    "datePublished": "2026-12-14",
+    "articleSection": "Airport Transfers",
+    "mainEntityOfPage": {
+     "@id": "https://www.quickoo.co.uk/blog/christmas-new-year-heathrow-transfers",
+     "@type": "WebPage"
+    }
+   },
+   {
+    "@id": "https://www.quickoo.co.uk/blog/christmas-new-year-heathrow-transfers#breadcrumb",
+    "@type": "BreadcrumbList",
+    "@context": "https://schema.org",
+    "itemListElement": [
+     {
+      "item": "https://www.quickoo.co.uk/",
+      "name": "Home",
+      "@type": "ListItem",
+      "position": 1
+     },
+     {
+      "item": "https://www.quickoo.co.uk/blog",
+      "name": "Blog",
+      "@type": "ListItem",
+      "position": 2
+     },
+     {
+      "item": "https://www.quickoo.co.uk/blog/christmas-new-year-heathrow-transfers",
+      "name": "Christmas and New Year Heathrow Transfers: How to Plan Your Holiday Journey",
+      "@type": "ListItem",
+      "position": 3
+     }
+    ]
+   }
+  ],
+  "status": "PUBLISH",
+  "publishDate": "2026-12-14",
+  "publishTime": "08:00",
+  "featuredImage": "https://www.quickoo.co.uk/home/hero-premium-travel-2.jpg",
+  "categories": [
+   "Airport Transfers"
+  ],
+  "tags": [
+   "heathrow",
+   "christmas",
+   "airport transfer"
+  ],
+  "createdAt": "2026-12-14T02:12:36.189Z",
+  "updatedAt": "2026-12-14T02:12:36.189Z",
+  "authorName": "Quickoo",
+  "authorUrl": "https://www.quickoo.co.uk/",
+  "meta": {
+   "seoTitle": "Christmas and New Year Heathrow Transfers: How to Plan Your Holiday Journey",
+   "seoDescription": "Plan your Christmas and New Year Heathrow transfer: holiday transport timetables, when to book, luggage, meet and greet, NYE road closures and fixed prices.",
+   "focusKeyword": "christmas heathrow transfer",
+   "keywords": [
+    "christmas heathrow transfer",
+    "new year airport transfer london",
+    "heathrow chauffeur"
+   ],
+   "ogTitle": "Christmas and New Year Heathrow Transfers: How to Plan Your Holiday Journey",
+   "ogDescription": "Plan your Christmas and New Year Heathrow transfer: holiday transport timetables, when to book, luggage, meet and greet, NYE road closures and fixed prices.",
+   "ogType": "article",
+   "ogUrl": "https://www.quickoo.co.uk/blog/christmas-new-year-heathrow-transfers",
+   "ogSiteName": "Quickoo",
+   "ogLocale": "en_GB",
+   "articleAuthor": "Quickoo",
+   "articleSection": "Airport Transfers",
+   "articleTags": [
+    "christmas heathrow transfer",
+    "new year airport transfer london",
+    "heathrow chauffeur"
+   ]
+  },
+  "customFields": {
+   "readingTime": "5 min read",
+   "rating": 10
+  }
+ },
+ {
+  "id": "9ff892d0-29b2-442d-b89e-94ca1e09171f",
+  "title": "Heathrow to Windsor by Chauffeur: Journey Time, Options and Booking Tips",
+  "slug": "heathrow-to-windsor-chauffeur",
+  "excerpt": "How to get from Heathrow to Windsor: journey times, train, taxi and chauffeur options, hourly hire for a day in Windsor, and tips for a smooth trip.",
+  "content": "<p>Windsor is one of the closest towns to Heathrow and one of the most visited, thanks to Windsor Castle, the riverside and the Great Park. Many travellers head there straight from the airport, whether for a hotel stay, a family day out or a business meeting in the Thames Valley. This guide explains your options and how to book a chauffeur for the trip.</p>\n<h2>How far is Windsor from Heathrow?</h2>\n<p>Windsor is roughly 8 to 10 miles west of Heathrow. By road the journey usually takes around 20 to 30 minutes, depending on the terminal, the time of day and traffic on the M4, M25 and local roads. Allow more time at rush hour and on busy weekends in town.</p>\n<h2>Your options from Heathrow to Windsor</h2>\n<div><table><thead><tr><th>Option</th><th>What to expect</th></tr></thead><tbody>\n<tr><td>Pre-booked chauffeur</td><td>Door to door, meet and greet in arrivals, help with luggage, fixed price agreed in advance</td></tr>\n<tr><td>Taxi from the rank</td><td>Available on arrival, price depends on the meter and traffic</td></tr>\n<tr><td>Train</td><td>No direct train. You usually travel towards Slough and change for the short branch line to Windsor and Eton Central, which takes longer with luggage</td></tr>\n<tr><td>Bus or coach</td><td>Cheapest option, but slower and less convenient with bags</td></tr>\n</tbody></table></div>\n<p>If you have luggage, children, an early or late flight, or simply want to arrive without changes, a pre-booked car is the easiest way to reach Windsor.</p>\n<h2>What a chauffeur transfer includes</h2>\n<ul>\n<li><strong>Flight tracking</strong>, so your pickup time follows your real landing time</li>\n<li><strong>Meet and greet</strong> in the arrivals hall with a name board</li>\n<li><strong>Help with luggage</strong> from the terminal to the car</li>\n<li><strong>Direct drop-off</strong> at your hotel, home or meeting address in Windsor</li>\n<li><strong>TfL-licensed, DBS-checked chauffeurs</strong> in a Mercedes E-Class or S-Class</li>\n</ul>\n<h2>Planning a day in Windsor? Consider hourly hire</h2>\n<p>If you want to land at Heathrow, visit Windsor Castle, have lunch in town and then travel on to London or a hotel, hourly hire can be simpler than booking several separate journeys. The car and chauffeur stay with you for the agreed time.</p>\n<ul>\n<li>Mercedes E-Class: £49 per hour plus VAT, 3 hour minimum</li>\n<li>Mercedes S-Class: £65 per hour plus VAT, 3 hour minimum</li>\n</ul>\n<p>For a single Heathrow to Windsor transfer, ask us for a fixed quote with your pickup terminal and Windsor address. Read more about <a href=\"https://www.quickoo.co.uk/blog/hourly-chauffeur-hire-london\">hourly chauffeur hire</a>.</p>\n<h2>Tips for a smooth trip</h2>\n<ul>\n<li>Give us your flight number, so we can adjust if your flight is early or delayed</li>\n<li>Share the exact Windsor address and any parking or access details for hotels</li>\n<li>Tell us the number of passengers and bags, and ask for a child seat if you need one</li>\n<li>If you are visiting Windsor Castle, check its opening times before you travel, as it sometimes closes at short notice</li>\n<li>For the return journey to Heathrow, allow extra time at busy periods</li>\n</ul>\n<h2>Book your Heathrow to Windsor chauffeur</h2>\n<p>Quickoo is based at 450 Bath Road, just minutes from Heathrow, and runs 24 hours a day, 7 days a week. See our <a href=\"https://www.quickoo.co.uk/heathrow-chauffeur-service\">Heathrow chauffeur service</a>, book online, or call 020 3576 1617 for a fixed quote to Windsor.</p>\n",
+  "bodyContent": "<p>Windsor is one of the closest towns to Heathrow and one of the most visited, thanks to Windsor Castle, the riverside and the Great Park. Many travellers head there straight from the airport, whether for a hotel stay, a family day out or a business meeting in the Thames Valley. This guide explains your options and how to book a chauffeur for the trip.</p>\n<h2>How far is Windsor from Heathrow?</h2>\n<p>Windsor is roughly 8 to 10 miles west of Heathrow. By road the journey usually takes around 20 to 30 minutes, depending on the terminal, the time of day and traffic on the M4, M25 and local roads. Allow more time at rush hour and on busy weekends in town.</p>\n<h2>Your options from Heathrow to Windsor</h2>\n<div><table><thead><tr><th>Option</th><th>What to expect</th></tr></thead><tbody>\n<tr><td>Pre-booked chauffeur</td><td>Door to door, meet and greet in arrivals, help with luggage, fixed price agreed in advance</td></tr>\n<tr><td>Taxi from the rank</td><td>Available on arrival, price depends on the meter and traffic</td></tr>\n<tr><td>Train</td><td>No direct train. You usually travel towards Slough and change for the short branch line to Windsor and Eton Central, which takes longer with luggage</td></tr>\n<tr><td>Bus or coach</td><td>Cheapest option, but slower and less convenient with bags</td></tr>\n</tbody></table></div>\n<p>If you have luggage, children, an early or late flight, or simply want to arrive without changes, a pre-booked car is the easiest way to reach Windsor.</p>\n<h2>What a chauffeur transfer includes</h2>\n<ul>\n<li><strong>Flight tracking</strong>, so your pickup time follows your real landing time</li>\n<li><strong>Meet and greet</strong> in the arrivals hall with a name board</li>\n<li><strong>Help with luggage</strong> from the terminal to the car</li>\n<li><strong>Direct drop-off</strong> at your hotel, home or meeting address in Windsor</li>\n<li><strong>TfL-licensed, DBS-checked chauffeurs</strong> in a Mercedes E-Class or S-Class</li>\n</ul>\n<h2>Planning a day in Windsor? Consider hourly hire</h2>\n<p>If you want to land at Heathrow, visit Windsor Castle, have lunch in town and then travel on to London or a hotel, hourly hire can be simpler than booking several separate journeys. The car and chauffeur stay with you for the agreed time.</p>\n<ul>\n<li>Mercedes E-Class: £49 per hour plus VAT, 3 hour minimum</li>\n<li>Mercedes S-Class: £65 per hour plus VAT, 3 hour minimum</li>\n</ul>\n<p>For a single Heathrow to Windsor transfer, ask us for a fixed quote with your pickup terminal and Windsor address. Read more about <a href=\"https://www.quickoo.co.uk/blog/hourly-chauffeur-hire-london\">hourly chauffeur hire</a>.</p>\n<h2>Tips for a smooth trip</h2>\n<ul>\n<li>Give us your flight number, so we can adjust if your flight is early or delayed</li>\n<li>Share the exact Windsor address and any parking or access details for hotels</li>\n<li>Tell us the number of passengers and bags, and ask for a child seat if you need one</li>\n<li>If you are visiting Windsor Castle, check its opening times before you travel, as it sometimes closes at short notice</li>\n<li>For the return journey to Heathrow, allow extra time at busy periods</li>\n</ul>\n<h2>Book your Heathrow to Windsor chauffeur</h2>\n<p>Quickoo is based at 450 Bath Road, just minutes from Heathrow, and runs 24 hours a day, 7 days a week. See our <a href=\"https://www.quickoo.co.uk/heathrow-chauffeur-service\">Heathrow chauffeur service</a>, book online, or call 020 3576 1617 for a fixed quote to Windsor.</p>\n",
+  "structuredData": [
+   {
+    "@id": "https://www.quickoo.co.uk/blog/heathrow-to-windsor-chauffeur#blogposting",
+    "url": "https://www.quickoo.co.uk/blog/heathrow-to-windsor-chauffeur",
+    "@type": "BlogPosting",
+    "image": [
+     "https://www.quickoo.co.uk/about/about-hero-luxury-vehicle.jpg"
+    ],
+    "author": {
+     "name": "Quickoo",
+     "@type": "Person",
+     "worksFor": {
+      "url": "https://www.quickoo.co.uk/",
+      "name": "Quickoo",
+      "@type": "Organization"
+     }
+    },
+    "@context": "https://schema.org",
+    "headline": "Heathrow to Windsor by Chauffeur: Journey Time, Options and Booking Tips",
+    "keywords": "heathrow to windsor, heathrow to windsor chauffeur, windsor airport transfer",
+    "publisher": {
+     "url": "https://www.quickoo.co.uk/",
+     "name": "Quickoo",
+     "@type": "Organization"
+    },
+    "inLanguage": "en-GB",
+    "description": "How to get from Heathrow to Windsor: journey times, train, taxi and chauffeur options, hourly hire for a day in Windsor, and tips for a smooth trip.",
+    "dateModified": "2026-12-14T02:12:36.189Z",
+    "datePublished": "2026-12-14",
+    "articleSection": "Airport Transfers",
+    "mainEntityOfPage": {
+     "@id": "https://www.quickoo.co.uk/blog/heathrow-to-windsor-chauffeur",
+     "@type": "WebPage"
+    }
+   },
+   {
+    "@id": "https://www.quickoo.co.uk/blog/heathrow-to-windsor-chauffeur#breadcrumb",
+    "@type": "BreadcrumbList",
+    "@context": "https://schema.org",
+    "itemListElement": [
+     {
+      "item": "https://www.quickoo.co.uk/",
+      "name": "Home",
+      "@type": "ListItem",
+      "position": 1
+     },
+     {
+      "item": "https://www.quickoo.co.uk/blog",
+      "name": "Blog",
+      "@type": "ListItem",
+      "position": 2
+     },
+     {
+      "item": "https://www.quickoo.co.uk/blog/heathrow-to-windsor-chauffeur",
+      "name": "Heathrow to Windsor by Chauffeur: Journey Time, Options and Booking Tips",
+      "@type": "ListItem",
+      "position": 3
+     }
+    ]
+   }
+  ],
+  "status": "PUBLISH",
+  "publishDate": "2026-12-14",
+  "publishTime": "08:00",
+  "featuredImage": "https://www.quickoo.co.uk/about/about-hero-luxury-vehicle.jpg",
+  "categories": [
+   "Airport Transfers"
+  ],
+  "tags": [
+   "heathrow",
+   "windsor",
+   "airport transfer"
+  ],
+  "createdAt": "2026-12-14T02:12:36.189Z",
+  "updatedAt": "2026-12-14T02:12:36.189Z",
+  "authorName": "Quickoo",
+  "authorUrl": "https://www.quickoo.co.uk/",
+  "meta": {
+   "seoTitle": "Heathrow to Windsor by Chauffeur: Journey Time, Options and Booking Tips",
+   "seoDescription": "Heathrow to Windsor guide: distance, journey time, train and taxi options, chauffeur transfers with meet and greet, and hourly hire for a day in Windsor.",
+   "focusKeyword": "heathrow to windsor",
+   "keywords": [
+    "heathrow to windsor",
+    "heathrow to windsor chauffeur",
+    "windsor airport transfer"
+   ],
+   "ogTitle": "Heathrow to Windsor by Chauffeur: Journey Time, Options and Booking Tips",
+   "ogDescription": "Heathrow to Windsor guide: distance, journey time, train and taxi options, chauffeur transfers with meet and greet, and hourly hire for a day in Windsor.",
+   "ogType": "article",
+   "ogUrl": "https://www.quickoo.co.uk/blog/heathrow-to-windsor-chauffeur",
+   "ogSiteName": "Quickoo",
+   "ogLocale": "en_GB",
+   "articleAuthor": "Quickoo",
+   "articleSection": "Airport Transfers",
+   "articleTags": [
+    "heathrow to windsor",
+    "heathrow to windsor chauffeur",
+    "windsor airport transfer"
+   ]
+  },
+  "customFields": {
+   "readingTime": "4 min read",
+   "rating": 10
+  }
+ },
+ {
   "id": "673c42d1-6cfa-4e0b-9abd-db69df3644db",
   "title": "London Chauffeur Options for Airports, Business and Events",
   "slug": "chauffeur-london",
