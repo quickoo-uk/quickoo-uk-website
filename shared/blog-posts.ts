@@ -19,7 +19,7 @@ export const BLOG_POSTS: UpliftBlog[] = [
     "url": "https://www.quickoo.co.uk/blog/christmas-new-year-heathrow-transfers",
     "@type": "BlogPosting",
     "image": [
-     "https://www.quickoo.co.uk/home/hero-premium-travel-2.jpg"
+     "https://www.quickoo.co.uk/blog-images/heathrow-terminal-2-entrance.jpg"
     ],
     "author": {
      "name": "Quickoo",
@@ -77,7 +77,7 @@ export const BLOG_POSTS: UpliftBlog[] = [
   "status": "PUBLISH",
   "publishDate": "2026-12-14",
   "publishTime": "08:00",
-  "featuredImage": "https://www.quickoo.co.uk/home/hero-premium-travel-2.jpg",
+  "featuredImage": "https://www.quickoo.co.uk/blog-images/heathrow-terminal-2-entrance.jpg",
   "categories": [
    "Airport Transfers"
   ],
@@ -131,7 +131,7 @@ export const BLOG_POSTS: UpliftBlog[] = [
     "url": "https://www.quickoo.co.uk/blog/heathrow-to-windsor-chauffeur",
     "@type": "BlogPosting",
     "image": [
-     "https://www.quickoo.co.uk/about/about-hero-luxury-vehicle.jpg"
+     "https://www.quickoo.co.uk/blog-images/windsor-castle-long-walk.jpg"
     ],
     "author": {
      "name": "Quickoo",
@@ -189,7 +189,7 @@ export const BLOG_POSTS: UpliftBlog[] = [
   "status": "PUBLISH",
   "publishDate": "2026-12-14",
   "publishTime": "08:00",
-  "featuredImage": "https://www.quickoo.co.uk/about/about-hero-luxury-vehicle.jpg",
+  "featuredImage": "https://www.quickoo.co.uk/blog-images/windsor-castle-long-walk.jpg",
   "categories": [
    "Airport Transfers"
   ],
