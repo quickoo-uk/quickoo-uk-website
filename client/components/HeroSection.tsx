@@ -15,27 +15,9 @@ export const HeroSection = () => {
     <>
       {/* ================= Banner ================= */}
       <section className="relative w-full overflow-hidden bg-[#1b1c1d] max-sm:flex max-sm:min-h-[58vh] max-sm:items-center">
-        {/* Desktop: car visual anchored to the right */}
-        <div className="pointer-events-none absolute inset-y-0 right-0 hidden lg:flex lg:items-center w-[57%]">
-          <img
-            src="/home/fleet-2026-hero.webp"
-            alt="Quickoo chauffeur fleet: Mercedes-Benz E-Class, S-Class and V-Class"
-            className="w-full h-auto object-contain"
-            style={{
-              WebkitMaskImage: "linear-gradient(to bottom, transparent, black 12%, black 88%, transparent), linear-gradient(to right, transparent, black 15%, black 96%, transparent)",
-              WebkitMaskComposite: "source-in",
-              maskImage: "linear-gradient(to bottom, transparent, black 12%, black 88%, transparent), linear-gradient(to right, transparent, black 15%, black 96%, transparent)",
-              maskComposite: "intersect",
-            }}
-          />
-          {/* Blend the image into the black panel */}
-          <div className="absolute inset-y-0 left-0 w-1/5 bg-gradient-to-r from-[#1b1c1d] to-transparent" />
-          <div className="absolute inset-x-0 top-0 h-1/3 bg-gradient-to-b from-[#1b1c1d] to-transparent" />
-          <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#1b1c1d] to-transparent" />
-        </div>
-
-        <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:mx-0 lg:max-w-none lg:pl-6 lg:pr-8 xl:pl-8 2xl:pl-12">
-          <div className="grid items-center gap-10 pt-8 pb-10 lg:grid-cols-2 lg:gap-12 lg:pt-6 lg:pb-6 max-sm:gap-5 max-sm:pt-6 max-sm:pb-4">
+        {/* Same centred container as the navbar and the other home sections */}
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid items-center gap-10 pt-8 pb-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-8 lg:py-14 xl:py-16 max-sm:gap-5 max-sm:pt-6 max-sm:pb-4">
             {/* Text content */}
             <div className="flex w-full flex-col items-center space-y-6 lg:space-y-5 text-center lg:items-start lg:text-left">
               <motion.div
@@ -57,7 +39,7 @@ export const HeroSection = () => {
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.4 }}
-                className="w-full text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-montserrat font-bold leading-[1.15] tracking-tight text-white lg:max-w-[15ch]"
+                className="w-full text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-montserrat font-bold leading-[1.15] tracking-tight text-white lg:max-w-[16ch]"
               >
                 Luxury Chauffeur Service
                 <span className="block mt-4 text-transparent bg-clip-text bg-gradient-to-r from-green-400 via-green-200 to-white text-2xl sm:text-3xl lg:text-4xl leading-tight font-semibold lg:max-w-[20ch]">
@@ -105,18 +87,24 @@ export const HeroSection = () => {
               </motion.div>
             </div>
 
-            {/* Mobile / tablet: car visual below the copy */}
+            {/* Car visual: below the copy on phones/tablets, right-hand column on desktop */}
             <motion.div
               initial={{ opacity: 0, scale: 1.05 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.9, delay: 0.3 }}
-              className="relative w-full lg:hidden"
+              className="relative w-full"
             >
-              {/* Whole photo, so all three cars stay visible on phones and tablets */}
+              {/* Whole photo, so all three cars stay visible at every width */}
               <img
                 src="/home/fleet-2026-hero.webp"
                 alt="Quickoo chauffeur fleet: Mercedes-Benz E-Class, S-Class and V-Class"
-                className="h-auto w-full rounded-2xl"
+                className="h-auto w-full rounded-2xl lg:rounded-none"
+                style={{
+                  WebkitMaskImage: "linear-gradient(to bottom, transparent, black 22%, black 82%, transparent), linear-gradient(to right, transparent, black 16%, black 86%, transparent)",
+                  WebkitMaskComposite: "source-in",
+                  maskImage: "linear-gradient(to bottom, transparent, black 22%, black 82%, transparent), linear-gradient(to right, transparent, black 16%, black 86%, transparent)",
+                  maskComposite: "intersect",
+                }}
               />
             </motion.div>
           </div>
