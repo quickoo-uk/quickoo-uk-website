@@ -412,7 +412,7 @@ export const BLOG_POSTS: UpliftBlog[] = [
   "status": "PUBLISH",
   "publishDate": "2026-12-11",
   "publishTime": "08:00",
-  "featuredImage": "https://www.quickoo.co.uk/blog-images/posts/03eba7d7-e747-4e81-87e2-f3e4c49e81ba.webp",
+  "featuredImage": "https://www.quickoo.co.uk/blog-images/posts/quickoo-black-e-class-london-hotel.webp",
   "categories": [
    "Chauffeur Service"
   ],
@@ -580,7 +580,7 @@ export const BLOG_POSTS: UpliftBlog[] = [
   "status": "PUBLISH",
   "publishDate": "2026-12-10",
   "publishTime": "08:00",
-  "featuredImage": "https://www.quickoo.co.uk/blog-images/posts/53085286-9547-4757-aeb2-a753e7cfeee1.webp",
+  "featuredImage": "https://www.quickoo.co.uk/blog-images/posts/quickoo-black-e-class-london-hotel.webp",
   "categories": [
    "Chauffeur Service"
   ],
@@ -865,7 +865,7 @@ export const BLOG_POSTS: UpliftBlog[] = [
   "status": "PUBLISH",
   "publishDate": "2026-12-08",
   "publishTime": "08:00",
-  "featuredImage": "https://www.quickoo.co.uk/blog-images/posts/4f922f47-0611-46d6-8ee8-43b15cbf694d.webp",
+  "featuredImage": "https://www.quickoo.co.uk/blog-images/posts/quickoo-black-e-class-london-hotel.webp",
   "categories": [
    "Chauffeur Service"
   ],
