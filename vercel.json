@@ -12,6 +12,16 @@
   },
   "redirects": [
     {
+      "source": "/terms",
+      "destination": "/terms-and-conditions",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy-policy",
+      "statusCode": 301
+    },
+    {
       "source": "/airport-chauffeur-service",
       "has": [
         {
