@@ -12,13 +12,7 @@ import {
   Star,
   UserCheck,
 } from "lucide-react";
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
-import { LandingInquiryForm } from "@/components/landing/LandingInquiryForm";
+import { LandingBookingPanel } from "@/components/landing/LandingBookingPanel";
 import {
   LANDING_PHONE,
   LANDING_PHONE_DISPLAY,
@@ -59,7 +53,7 @@ const BENEFITS = [
     icon: UserCheck,
     title: "Professional vetted chauffeurs",
     description:
-      "Background-checked, licensed and discreet. Suited chauffeurs who know the UK road network and take the most efficient route, every time.",
+      "Background-checked, licensed and discreet. Suited chauffeurs who know London roads and take the most efficient route, every time.",
   },
   {
     icon: Sparkles,
@@ -96,9 +90,18 @@ const AIRPORTS = [
   "Stansted (STN)",
   "Luton (LTN)",
   "London City (LCY)",
-  "Birmingham (BHX)",
-  "Manchester (MAN)",
-  "Southampton (SOU)",
+  "Southend (SEN)",
+];
+
+const JET_CENTRES = [
+  { name: "Farnborough Airport", note: "Hampshire · business aviation only" },
+  { name: "London Biggin Hill", note: "Kent · private jet airport" },
+  { name: "RAF Northolt", note: "West London · close to Heathrow" },
+  { name: "London Luton private jet terminals", note: "Bedfordshire · busy FBOs" },
+  { name: "London Stansted private jet terminals", note: "Essex · FBOs" },
+  { name: "London City Jet Centre", note: "Docklands · minutes from the City" },
+  { name: "London Oxford Airport", note: "Kidlington · private and business jets" },
+  { name: "Heathrow & Gatwick private terminals", note: "VIP and private aviation" },
 ];
 
 const SERVICES = [
@@ -106,7 +109,7 @@ const SERVICES = [
     icon: PlaneLanding,
     title: "Airport transfers",
     description:
-      "Meet & greet at arrivals, flight tracking and 60 minutes of free waiting time at all major UK airports.",
+      "Meet & greet at arrivals, flight tracking and 60 minutes of free waiting time at every London airport.",
   },
   {
     icon: BadgeCheck,
@@ -128,51 +131,22 @@ const SERVICES = [
   },
 ];
 
-const FAQS = [
-  {
-    q: "How much does a chauffeur cost?",
-    a: "Every journey has a fixed, all-inclusive fare based on your route and vehicle class. Send your journey details and our team will reply with the arrangements.",
-  },
-  {
-    q: "What happens if my flight is delayed?",
-    a: "We track your flight in real time and adjust the pickup automatically at no extra cost. You get 60 minutes of free waiting time on airport arrivals, starting after your flight lands.",
-  },
-  {
-    q: "How far in advance should I contact you?",
-    a: "We recommend contacting us at least 12 hours ahead so we can allocate the right vehicle and chauffeur. Same-day and short-notice journeys are usually possible — call us on " +
-      LANDING_PHONE_DISPLAY +
-      " and we will confirm availability straight away.",
-  },
-  {
-    q: "Will my chauffeur meet me inside the terminal?",
-    a: "Yes. Your chauffeur waits in the arrivals hall with a name board, helps with luggage and walks you to the vehicle. You will receive their name and contact details before pickup.",
-  },
-  {
-    q: "Can I request a return or multi-stop journey?",
-    a: "Yes. Add return trips, extra stops or full-day hourly hire to your inquiry, or arrange them by phone with our 24/7 team.",
-  },
-  {
-    q: "Which payment methods do you accept?",
-    a: "All major credit and debit cards are accepted online through our secure checkout. Corporate accounts with monthly invoicing are available on request.",
-  },
-];
-
 export default function GoogleAdsLanding() {
   return (
     <LandingShell
       title="Luxury Chauffeur Hire London | Fixed Price Airport Transfers | Quickoo"
-      description="Request a professional chauffeur in London and across the UK. Fixed all-inclusive prices, free flight tracking, meet & greet and 24/7 support."
+      description="Request a professional chauffeur in London. Fixed all-inclusive prices, free flight tracking, meet & greet and 24/7 support."
       primaryAnchor="#inquiry"
-      primaryLabel="Send inquiry"
+      primaryLabel="Get instant price"
     >
       <Hero />
-      <TrustBar />
-      <Benefits />
       <Fleet />
+      <Benefits />
+      <TrustBar />
       <HowItWorks />
       <Services />
       <Airports />
-      <Faq />
+      <PrivateJets />
       <FinalCta />
     </LandingShell>
   );
@@ -184,13 +158,13 @@ const Hero = () => (
   <section id="inquiry" className="relative w-full overflow-hidden bg-[#0a1a02] scroll-mt-20">
     <div className="absolute inset-0 z-0">
       <img
-        src="/home/hero-premium-travel-1.png"
+        src="/home/fleet-2026-hero.webp"
         alt=""
         aria-hidden
-        className="h-full w-full object-cover"
+        className="h-full w-full object-cover object-bottom"
         fetchPriority="high"
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/70 to-black/85 lg:bg-gradient-to-r lg:from-black/90 lg:via-black/70 lg:to-black/50" />
+      <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/55 to-black/70 lg:bg-gradient-to-r lg:from-black/85 lg:via-black/45 lg:to-black/60" />
     </div>
 
     <div className="relative z-10 mx-auto grid w-full max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[1.05fr_minmax(0,0.95fr)] lg:gap-12 lg:px-8 lg:py-20 max-sm:gap-5 max-sm:py-8">
@@ -198,7 +172,7 @@ const Hero = () => (
       <motion.div initial="hidden" animate="visible" variants={fadeUp} transition={{ duration: 0.6 }}>
         <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-[#a3e635] backdrop-blur">
           <Star className="h-3.5 w-3.5 fill-[#a3e635] text-[#a3e635]" />
-          Premium chauffeur service · UK wide
+          Premium chauffeur service · London
         </span>
 
         <h1 className="mt-5 font-montserrat text-3xl font-extrabold leading-[1.12] text-white sm:text-4xl lg:text-5xl">
@@ -207,7 +181,7 @@ const Hero = () => (
         </h1>
 
         <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-200 sm:text-lg max-sm:line-clamp-2">
-          Airport transfers, corporate travel and hourly chauffeur hire across London and the UK.
+          Airport transfers, corporate travel and hourly chauffeur hire across London.
           Professional vetted chauffeurs, immaculate premium vehicles, and a price that never
           changes after it is confirmed.
         </p>
@@ -249,7 +223,7 @@ const Hero = () => (
         </div>
       </motion.div>
 
-      {/* Inquiry form */}
+      {/* Booking engine + inquiry form */}
       <motion.div
         initial="hidden"
         animate="visible"
@@ -257,7 +231,7 @@ const Hero = () => (
         transition={{ duration: 0.6, delay: 0.15 }}
         className="w-full"
       >
-        <LandingInquiryForm />
+        <LandingBookingPanel />
       </motion.div>
     </div>
   </section>
@@ -442,7 +416,7 @@ const Airports = () => (
     <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
       <SectionHeading
         eyebrow="Airport transfers"
-        title="Covering every major UK airport"
+        title="Covering every major London airport"
         subtitle="Meet & greet at arrivals, real-time flight tracking and 60 minutes of complimentary waiting time — included as standard."
       />
 
@@ -461,29 +435,40 @@ const Airports = () => (
   </section>
 );
 
-/* ----------------------------------- FAQ ---------------------------------- */
+/* ------------------------------- Private jets ------------------------------ */
 
-const Faq = () => (
+const PrivateJets = () => (
   <section className="bg-slate-50 py-16 sm:py-20">
-    <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 lg:px-8">
-      <SectionHeading eyebrow="FAQ" title="Questions before you travel" />
+    <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <SectionHeading
+        eyebrow="Private jet transfers"
+        title="Chauffeurs for every London private jet centre"
+        subtitle="Your chauffeur waits at the private terminal before you land, we monitor your arrival time, handle your luggage and keep everything discreet."
+      />
 
-      <Accordion type="single" collapsible className="mt-10 w-full space-y-3">
-        {FAQS.map((faq, i) => (
-          <AccordionItem
-            key={faq.q}
-            value={`faq-${i}`}
-            className="overflow-hidden rounded-xl border border-slate-200 bg-white px-5"
+      <div className="mx-auto mt-10 grid max-w-5xl gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {JET_CENTRES.map((c) => (
+          <div
+            key={c.name}
+            className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
           >
-            <AccordionTrigger className="text-left font-montserrat text-base font-semibold text-[#0a1a02] hover:no-underline">
-              {faq.q}
-            </AccordionTrigger>
-            <AccordionContent className="text-sm leading-relaxed text-slate-600">
-              {faq.a}
-            </AccordionContent>
-          </AccordionItem>
+            <PlaneLanding className="h-5 w-5 text-[#487307]" />
+            <h3 className="mt-3 font-montserrat text-base font-semibold text-[#0a1a02]">
+              {c.name}
+            </h3>
+            <p className="mt-1 text-sm text-slate-600">{c.note}</p>
+          </div>
         ))}
-      </Accordion>
+      </div>
+
+      <p className="mx-auto mt-8 max-w-2xl text-center text-sm text-slate-600">
+        S-Class, V-Class and Range Rover available for private aviation transfers, 24/7.
+        Call{" "}
+        <a href={`tel:${LANDING_PHONE}`} className="font-semibold text-[#487307] underline">
+          {LANDING_PHONE_DISPLAY}
+        </a>{" "}
+        or use the booking form above.
+      </p>
     </div>
   </section>
 );

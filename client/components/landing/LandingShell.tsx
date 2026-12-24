@@ -140,7 +140,7 @@ const LandingFooter = () => (
         </a>
         <p className="max-w-md text-sm text-slate-400">
           Licensed private hire chauffeur service. Airport transfers, corporate travel and
-          hourly hire across London and the UK.
+          hourly hire across London.
         </p>
       </div>
 

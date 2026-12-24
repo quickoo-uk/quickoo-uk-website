@@ -15,7 +15,29 @@ export type AdsEventName =
   | "lp_call_click"
   | "lp_whatsapp_click"
   | "lp_inquiry_start"
-  | "lp_inquiry_submit";
+  | "lp_inquiry_submit"
+  | "lp_booking_tab"
+  | "lp_booking_start"
+  | "lp_booking_complete";
+
+/** Session flag: the visitor came through the Google Ads landing page. */
+export const LP_SESSION_KEY = "qk_from_ads_lp";
+
+export const markFromAdsLanding = () => {
+  try {
+    sessionStorage.setItem(LP_SESSION_KEY, "1");
+  } catch {
+    /* noop */
+  }
+};
+
+export const cameFromAdsLanding = () => {
+  try {
+    return sessionStorage.getItem(LP_SESSION_KEY) === "1";
+  } catch {
+    return false;
+  }
+};
 
 /** Fire a GA4/Ads event. Safe to call when no tag is installed. */
 export const trackAdsEvent = (
