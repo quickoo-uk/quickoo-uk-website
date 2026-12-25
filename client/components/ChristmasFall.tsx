@@ -3,9 +3,9 @@ import { useLocation } from "react-router-dom";
 
 // Festive "falling decorations" shown for 10 seconds when someone opens the site.
 // Runs once per page load (this component sits outside <Routes>), never blocks
-// clicks, and switches itself off automatically after 29 December 2026.
+// clicks, and switches itself off automatically after 25 December 2026.
 
-const LAST_DAY_END = Date.UTC(2026, 11, 30, 0, 0, 0); // end of 29 Dec 2026 (UK time = GMT)
+const LAST_DAY_END = Date.UTC(2026, 11, 26, 0, 0, 0); // end of 25 Dec 2026 (UK time = GMT)
 const SHOW_MS = 10000;
 const ITEMS = ["⭐", "🌟", "🍬", "🍭", "🍒", "❄️", "🎁", "🎄", "🔔", "❄️", "⭐", "🍒"];
 const COUNT = 42;
