@@ -24,6 +24,7 @@ const STATIC_PATHS = [
   "/contact",
   "/get-quotes",
   "/book-fleet",
+  "/book-now",
   "/blog",
   "/faq",
   "/privacy-policy",
