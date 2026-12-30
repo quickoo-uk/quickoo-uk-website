@@ -40,6 +40,7 @@ const POPULAR_PAGES = [
   { label: "Airport Chauffeur London", href: "/airport-chauffeur-service-london" },
   { label: "Hourly Chauffeur Hire", href: "/hourly-chauffeur-hire-london" },
   { label: "Executive Car Service", href: "/executive-car-service-london" },
+  { label: "Windsor & Ascot Chauffeur", href: "/windsor-ascot-chauffeur" },
 ];
 
 const PAGES = [

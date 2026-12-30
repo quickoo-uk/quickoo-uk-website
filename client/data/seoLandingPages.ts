@@ -120,6 +120,7 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       { label: "Hourly chauffeur hire", href: "/hourly-chauffeur-hire-london" },
       { label: "Best way from Heathrow to London", href: "/blog/best-way-to-travel-from-heathrow-to-london" },
       { label: "Private jet and FBO transfers", href: "/services/private-jet-chauffeur" },
+      { label: "Windsor & Ascot chauffeur", href: "/windsor-ascot-chauffeur" },
     ],
   },
   {
@@ -362,6 +363,92 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       { label: "Hourly chauffeur hire", href: "/hourly-chauffeur-hire-london" },
       { label: "Airport chauffeur service London", href: "/airport-chauffeur-service-london" },
       { label: "DBS checks for chauffeurs explained", href: "/blog/chauffeur-dbs-checks-explained-private-hire-drivers" },
+    ],
+  },
+  {
+    path: "/windsor-ascot-chauffeur",
+    seoTitle: "Windsor & Ascot Chauffeur | Minutes From Heathrow | Quickoo",
+    seoDescription:
+      "Chauffeur service for Windsor and Ascot from our Heathrow base: airport transfers, days out, race days and hourly hire. E-Class £49/h, S-Class £65/h + VAT.",
+    chip: "Windsor & Ascot chauffeur",
+    h1: "Windsor and Ascot Chauffeur Service",
+    intro:
+      "Windsor and Ascot are two of the closest destinations to our base at Heathrow. Quickoo drives guests between Heathrow and Windsor or Ascot, between hotels and London, and for full days out with the chauffeur waiting at each stop. Every journey is private, in a Mercedes, with a TfL licensed, DBS-checked chauffeur.",
+    heroImage: "/blog-images/windsor-castle-long-walk.jpg",
+    heroImageAlt: "The Long Walk leading to Windsor Castle",
+    highlights: [
+      "Windsor is about 8 to 10 miles from Heathrow",
+      "Airport transfers, days out and race days",
+      "E-Class £49/h, S-Class £65/h, 3-hour minimum",
+      "24/7, based at 450 Bath Road, UB7 0EB",
+    ],
+    priceTitle: "Windsor and Ascot chauffeur prices",
+    priceNote:
+      "All prices are plus VAT, with a 3-hour minimum for hourly hire. Single transfers between Heathrow, Windsor, Ascot and London are quoted on request with your exact addresses.",
+    prices: [
+      HOURLY_ROW,
+      { journey: "Heathrow to or from Windsor or Ascot (single transfer)", eClass: "Quote on request", sClass: "Quote on request" },
+    ],
+    sections: [
+      {
+        heading: "Your Heathrow neighbours: Windsor and Ascot",
+        paragraphs: [
+          "Windsor is roughly 8 to 10 miles west of Heathrow, and by road the drive usually takes around 20 to 30 minutes, depending on the terminal, the time of day and traffic on the M4, M25 and local roads. Ascot is a little further on. Because our cars start from Heathrow rather than Central London, these are short, everyday journeys for us.",
+          "There is no direct train from Heathrow to Windsor or Ascot, so with luggage, children or a tight schedule a pre-booked chauffeur is the simplest way to travel.",
+        ],
+      },
+      {
+        heading: "Popular Windsor and Ascot journeys",
+        paragraphs: [],
+        bullets: [
+          "Heathrow arrivals to hotels in Windsor, Ascot and the Thames Valley",
+          "Days out to Windsor Castle, the town and Windsor Great Park",
+          "Race days at Ascot Racecourse, with the car waiting for your return",
+          "Business meetings in Windsor, Slough, Maidenhead and Reading",
+          "Windsor or Ascot to Central London for dinners, shows and shopping",
+          "Hotel to Heathrow departures, timed around your flight",
+        ],
+      },
+      {
+        heading: "Hourly hire for a day out",
+        paragraphs: [
+          "If your plan includes several stops, hourly hire is usually easier than separate transfers. You keep the same car and chauffeur for the day: for example a Heathrow pickup, a visit to Windsor Castle, lunch in town and then a drive on to London or your hotel. The Mercedes E-Class is £49 per hour and the S-Class is £65 per hour, with a 3-hour minimum, plus VAT.",
+        ],
+      },
+      {
+        heading: "Cars for every group",
+        paragraphs: [
+          "The Mercedes E-Class suits up to 3 passengers with luggage, and the S-Class adds first-class comfort. The Mercedes V-Class carries up to 7 passengers, and Sprinter and minibus options cover larger groups. Range Rover, Maybach and Rolls-Royce are available on request.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How far is Windsor from Heathrow?",
+        a: "Windsor is roughly 8 to 10 miles west of Heathrow. By road the journey usually takes around 20 to 30 minutes, depending on the terminal, time of day and traffic.",
+      },
+      {
+        q: "How much is a chauffeur for a day in Windsor or Ascot?",
+        a: "Hourly hire is £49 per hour in a Mercedes E-Class and £65 per hour in a Mercedes S-Class, with a 3-hour minimum, plus VAT. Single transfers are quoted on request.",
+      },
+      {
+        q: "Can you drive us to Ascot races and wait?",
+        a: "Yes. Book hourly hire and your chauffeur stays with the car for your return journey. Tell us your race day and timings early, as race days are busy.",
+      },
+      {
+        q: "Do you pick up from Heathrow and go straight to Windsor?",
+        a: "Yes. We track your flight, meet you in arrivals with a name sign, help with your luggage and drive you directly to your Windsor or Ascot address.",
+      },
+      {
+        q: "Are you licensed?",
+        a: "Yes. Quickoo Private Limited is a TfL licensed private hire operator (licence 11668), and our chauffeurs are licensed and DBS-checked.",
+      },
+    ],
+    related: [
+      { label: "Heathrow to Windsor by chauffeur", href: "/blog/heathrow-to-windsor-chauffeur" },
+      { label: "Heathrow chauffeur service", href: "/heathrow-chauffeur-service" },
+      { label: "Hourly chauffeur hire", href: "/hourly-chauffeur-hire-london" },
+      { label: "Private jet chauffeur service", href: "/services/private-jet-chauffeur" },
     ],
   },
 ];

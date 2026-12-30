@@ -20,6 +20,7 @@ const STATIC_PATHS = [
   "/airport-chauffeur-service-london",
   "/hourly-chauffeur-hire-london",
   "/executive-car-service-london",
+  "/windsor-ascot-chauffeur",
   "/about",
   "/contact",
   "/get-quotes",

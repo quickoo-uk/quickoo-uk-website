@@ -322,7 +322,7 @@
       "destination": "/app-shell.html"
     },
     {
-      "source": "/(heathrow-chauffeur-service|airport-chauffeur-service-london|hourly-chauffeur-hire-london|executive-car-service-london)",
+      "source": "/(heathrow-chauffeur-service|airport-chauffeur-service-london|hourly-chauffeur-hire-london|executive-car-service-london|windsor-ascot-chauffeur)",
       "destination": "/app-shell.html"
     },
     {
