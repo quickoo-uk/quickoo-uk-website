@@ -28,7 +28,7 @@ const SERVICE_IMAGES: Record<string, string> = {
   "special-events": "/services/special-events-distinct.jpg",
   "private-jet": "/services/private-jet-hero.jpg",
   "city-tours": "/services/city-tours-distinct-2_cleanup.png",
-  "private-jet-chauffeur": "/services/private-jet-hero-2_cleanup.png",
+  "private-jet-chauffeur": "/services/private-jet-dawn-s-class.jpg",
   "london-cruise-transfer": "/services/city-tours-hero-2_cleanup.png",
 };
 
